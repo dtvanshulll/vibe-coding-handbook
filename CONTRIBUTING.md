@@ -39,6 +39,12 @@ Say exactly how something was checked:
 
 Never claim testing that didn't happen.
 
+## Resource types
+
+Not every resource is a GitHub repo. Tag each entry with what it actually is — see [`docs/evaluation-methodology/resource-types.md`](docs/evaluation-methodology/resource-types.md) for the full definitions and which fields apply to each type:
+
+Repository · Skill · MCP server · Guideline · Template · Library · Workflow · Reference
+
 ## Resource entry format
 
 Not every field applies to every resource — skip what's irrelevant (a guideline doesn't need an install command).
