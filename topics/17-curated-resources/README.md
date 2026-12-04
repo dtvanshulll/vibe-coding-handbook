@@ -14,15 +14,17 @@ Start with whichever group matches what you're missing right now. Check each ent
 
 **Last checked:** 2026-12-04 — site and CLI both work; confirmed by using them directly in this repo.
 
+**Recommendation:** Recommended — the actual tool this repo was built with; no serious alternative for cross-agent skill discovery. **Verified by testing** (used directly, not just read about).
+
 ## Curated skill/plugin lists
 
-**[anthropics/skills](https://github.com/anthropics/skills)** — Anthropic's own official repository of first-party skills. The most authoritative source for what a skill is supposed to look like.
+**[anthropics/skills](https://github.com/anthropics/skills)** — Anthropic's own official repository of first-party skills. The most authoritative source for what a skill is supposed to look like. **Recommended** — the canonical reference, straight from the source. *Verified through documentation.*
 
-**[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** — A broad, hand-curated list covering skills, hooks, slash commands, and plugins for Claude Code. Good general starting point.
+**[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** — A broad, hand-curated list covering skills, hooks, slash commands, and plugins for Claude Code. Good general starting point. **Recommended** — broad, active, well-maintained. *Verified through documentation.*
 
-**[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)** — A large curated list focused specifically on Claude Skills and Plugins.
+**[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)** — A large curated list focused specifically on Claude Skills and Plugins. **Recommended** — narrower focus than the list above, useful as a second source. *Verified through documentation.*
 
-**[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** — A cross-agent list (Claude Code, Codex, Gemini CLI, Cursor), useful if you're not committed to one agent.
+**[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** — A cross-agent list (Claude Code, Codex, Gemini CLI, Cursor), useful if you're not committed to one agent. **Worth exploring** — newer and narrower than the Claude-specific lists above, but the only one that isn't Claude-only. *Verified through documentation.*
 
 **Last checked:** 2026-12-04 — all four repos found live via search; star counts and skill totals vary by source and change constantly, so check each repo directly rather than trusting a cached number.
 

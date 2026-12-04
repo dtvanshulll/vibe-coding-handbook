@@ -16,6 +16,10 @@ The original blog post defining Clean Architecture — business rules at the cen
 
 **Last checked:** 2026-12-04 — page loads, content matches description.
 
+**Recommendation:** Recommended — the primary source nearly every other explanation of Clean Architecture points back to.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Microsoft Learn: Common Web Application Architectures
@@ -33,6 +37,10 @@ Walks through monolithic, N-Layer, and Clean Architecture side by side, with dia
 **Cost:** Free.
 
 **Last checked:** 2026-12-04 — page loads, covers monolithic/layered/Clean Architecture as described.
+
+**Recommendation:** Recommended — the clearest side-by-side comparison of the three patterns, despite the .NET framing.
+
+**Verification:** Verified through documentation.
 
 ---
 
@@ -52,6 +60,10 @@ A short overview of Domain-Driven Design — building the software model around 
 
 **Last checked:** 2026-12-04 — page loads, content matches description.
 
+**Recommendation:** Recommended — fast way to get the vocabulary straight before it gets confusing elsewhere.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Next.js: Project Structure and Organization
@@ -70,6 +82,10 @@ Official documentation on Next.js App Router folder and file conventions, plus s
 
 **Last checked:** 2026-12-04 — page loads, content matches description.
 
+**Recommendation:** Recommended — straight from the framework maintainers, stays current with actual router conventions.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Python Packaging Authority: Packaging Python Projects
@@ -87,3 +103,7 @@ The official tutorial for structuring and packaging a Python project, including 
 **Cost:** Free.
 
 **Last checked:** 2026-12-04 — page loads, confirms the `src` layout recommendation.
+
+**Recommendation:** Recommended — authoritative and kept current by the people maintaining the actual tooling.
+
+**Verification:** Verified through documentation.

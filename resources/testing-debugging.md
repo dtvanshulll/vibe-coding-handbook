@@ -16,6 +16,10 @@ An open-source browser automation and end-to-end testing framework from Microsof
 
 **Last checked:** 2026-12-04 — official site confirms current docs, CLI, and MCP server for agent-driven testing.
 
+**Recommendation:** Recommended — the standard pick for E2E testing, actively maintained by Microsoft.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Chrome DevTools — Lighthouse & Performance panel
@@ -34,6 +38,10 @@ Built into every Chromium browser. Lighthouse audits a page; the Performance pan
 
 **Last checked:** 2026-12-04 — official Chrome for Developers docs confirm the panel and current workflow.
 
+**Recommendation:** Recommended — free, built-in, no real substitute for browser-level diagnosis.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## pytest
@@ -51,3 +59,7 @@ The standard test framework for Python projects: plain `assert` statements, fixt
 **Cost:** Free and open source.
 
 **Last checked:** 2026-12-04 — official docs site live and current.
+
+**Recommendation:** Recommended — the de facto standard for Python testing.
+
+**Verification:** Verified through documentation.

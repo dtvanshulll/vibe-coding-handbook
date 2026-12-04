@@ -16,6 +16,10 @@ A one-page business model format, created by Ash Maurya, for sketching a product
 
 **Last checked:** 2026-12-04 — site loads and describes the Lean Canvas product and Ash Maurya's work.
 
+**Recommendation:** Recommended — the standard, widely-used format for this exact job.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Canvanizer (free Lean Canvas tool)
@@ -33,6 +37,10 @@ A free, browser-based tool for actually filling out a Lean Canvas, with a public
 **Cost:** Free plan available (50 notes, personal workspace). Paid plans ($25-$75/year) add unlimited private canvases and collaborators.
 
 **Last checked:** 2026-12-04 — page loads, confirms the free plan, and offers an email-free public demo.
+
+**Recommendation:** Worth exploring — fine for a quick solo canvas; pay attention to the free-tier note limit if collaborating.
+
+**Verification:** Verified through documentation.
 
 ---
 
@@ -52,6 +60,10 @@ Rob Fitzpatrick's short book and method for talking to potential users without l
 
 **Last checked:** 2026-12-04 — site loads, confirms the book's focus and formats for sale.
 
+**Recommendation:** Recommended — the clearest, most specific fix for the "would you use this?" interviewing mistake.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Nielsen Norman Group: Competitive Usability Evaluations
@@ -69,3 +81,7 @@ A short, free article laying out a method for comparing your product idea agains
 **Cost:** Free to read. The site also promotes paid courses and a membership, but the article itself isn't gated.
 
 **Last checked:** 2026-12-04 — article loads and its described method (comparing 2-4 competitor designs, expert review or task-based testing) matches the description above.
+
+**Recommendation:** Recommended — free, specific, and fills the "how do I actually compare competitors" gap most planning advice skips.
+
+**Verification:** Verified through documentation.

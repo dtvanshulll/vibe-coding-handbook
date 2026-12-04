@@ -16,6 +16,10 @@ Error monitoring and performance tracking that catches exceptions in production 
 
 **Last checked:** 2026-12-04 — pricing page confirms a free Developer plan exists; exact quota numbers vary across sources, so verify current limits at sentry.io/pricing before relying on a specific number.
 
+**Recommendation:** Recommended — the standard for turning "it's broken" into an actual stack trace.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## UptimeRobot
@@ -34,6 +38,10 @@ A simple uptime checker that pings your site on a schedule and alerts you when i
 
 **Last checked:** 2026-12-04 — official pricing page confirms a no-credit-card free tier with 5-minute checks.
 
+**Recommendation:** Recommended — simple, free tier is genuinely usable, not a teaser.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Keep a Changelog
@@ -51,3 +59,7 @@ A simple, standard format for writing a changelog: newest release first, changes
 **Cost:** Free (it's a convention, not a product).
 
 **Last checked:** 2026-12-04 — site loads and confirms the format (newest-first, ISO dates, the six change types).
+
+**Recommendation:** Recommended — a convention with no cost and no real competing standard.
+
+**Verification:** Verified through documentation.

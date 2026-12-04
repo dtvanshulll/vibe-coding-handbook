@@ -16,6 +16,10 @@ A free browser extension from Deque that scans a page for accessibility issues u
 
 **Last checked:** 2026-12-04 — confirmed live on the Chrome Web Store, built on axe-core, free with paid Pro tier.
 
+**Recommendation:** Recommended — the fast first pass before any manual check.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## WebAIM WCAG 2 Checklist
@@ -34,6 +38,34 @@ A practical checklist for implementing the most common WCAG (Web Content Accessi
 
 **Last checked:** 2026-12-04 — confirmed live, WebAIM's own framing as recommendations (not the W3C standard) verified.
 
+**Recommendation:** Recommended — the practical bridge between the raw WCAG spec and actually checking your work.
+
+**Verification:** Verified through documentation.
+
+---
+
+## NVDA (NonVisual Desktop Access)
+
+[nvaccess.org](https://www.nvaccess.org/download/)
+
+A free, open-source screen reader for Windows — the actual tool a scanner like axe DevTools can't replace.
+
+**Why useful:** Automated scanners catch what's mechanically detectable (missing labels, bad contrast). They can't tell you whether your site actually makes sense when read aloud, in order, with no visual layout to lean on. NVDA is how you find that out firsthand.
+
+**When to use:** Before launch, for a manual pass through your main flows — not a replacement for axe DevTools above, a complement to it.
+
+**When not to:** On macOS/iOS — use the built-in VoiceOver instead; NVDA is Windows-only.
+
+**Setup:** Download and install from the official site; free, no account needed.
+
+**Cost:** Free and open source.
+
+**Last checked:** 2026-12-04 — nvaccess.org confirms the current release (2026.1.1) and that it remains free to download.
+
+**Recommendation:** Recommended — the standard free screen reader for Windows, no real alternative at this price.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Google Search Central: SEO Starter Guide
@@ -51,3 +83,7 @@ Google's own guide to making a site crawlable, indexable, and understandable by 
 **Cost:** Free.
 
 **Last checked:** 2026-12-04 — confirmed live, Google states the guide rarely changes and targets newer site owners.
+
+**Recommendation:** Recommended — the primary source, free, no ranking-trick nonsense.
+
+**Verification:** Verified through documentation.

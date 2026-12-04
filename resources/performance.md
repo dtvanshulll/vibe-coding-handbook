@@ -16,6 +16,10 @@ An automated page audit built into Chrome, scoring performance, accessibility, b
 
 **Last checked:** 2026-12-04 — official Chrome for Developers docs confirm current workflow and report categories.
 
+**Recommendation:** Recommended — free, built-in, the right first step for any slow page.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## web.dev: Web Vitals
@@ -34,6 +38,10 @@ The reference for Core Web Vitals (LCP, CLS, INP) — the three metrics Google t
 
 **Last checked:** 2026-12-04 — official web.dev page confirms current Core Web Vitals (CLS, INP stable) and recommends the web-vitals library for measurement.
 
+**Recommendation:** Recommended — the standard reference for what "fast" means on the web.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Chrome DevTools: Performance panel
@@ -51,3 +59,31 @@ Records a detailed, frame-by-frame trace of what the browser did during a real i
 **Cost:** Free, built into the browser.
 
 **Last checked:** 2026-12-04 — official Chrome for Developers docs confirm the panel's current purpose and relationship to Lighthouse.
+
+**Recommendation:** Recommended — free, built-in, no real substitute for diagnosing a specific janky interaction.
+
+**Verification:** Verified through documentation.
+
+---
+
+## py-spy
+
+[github.com/benfred/py-spy](https://github.com/benfred/py-spy)
+
+A sampling profiler for Python that attaches to a running process (or launches one) and shows you exactly where time is actually going — without adding any instrumentation to your code.
+
+**Why useful:** The frontend tools above only cover the browser. When the slowness is on the backend — a Python service, a script, a worker process — this is the equivalent: it generates flame graphs and a live top-style view of what's actually running, no code changes needed.
+
+**When to use:** A Python backend or script that's slow and you don't know why. Launch the script through `py-spy record` or attach to a running PID.
+
+**When not to:** Non-Python backends — use the equivalent for your language (e.g. `pprof` for Go, a database's own `EXPLAIN ANALYZE` for slow queries specifically).
+
+**Setup:** `pip install py-spy`, then `py-spy record -o profile.svg -- python your_script.py` to get a flame graph. Attaching to an existing process on Linux usually needs root; launching through py-spy avoids that.
+
+**Cost:** Free and open source (GPL v3).
+
+**Last checked:** 2026-12-04 — github.com/benfred/py-spy confirmed as the canonical repo (not one of its many forks); current install and usage commands verified against the README.
+
+**Recommendation:** Recommended — the standard sampling profiler for Python, no code changes required.
+
+**Verification:** Verified through documentation.

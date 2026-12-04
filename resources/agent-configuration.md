@@ -16,6 +16,10 @@ Anthropic's official docs on `CLAUDE.md`: where the file can live, how imports w
 
 **Last checked:** 2026-12-04.
 
+**Recommendation:** Recommended — the authoritative source for how Claude Code actually loads this file.
+
+**Verification:** Verified through documentation.
+
 ## AGENTS.md
 
 [https://agents.md](https://agents.md)
@@ -32,6 +36,10 @@ An open, shared spec for a project-instructions file that multiple coding agents
 
 **Last checked:** 2026-12-04.
 
+**Recommendation:** Worth exploring — genuinely useful if you use more than one agent; redundant if you only use Claude Code.
+
+**Verification:** Verified through documentation.
+
 ## Cursor Project Rules
 
 [https://cursor.com/docs/context/rules](https://cursor.com/docs/context/rules)
@@ -47,3 +55,7 @@ Cursor's current system for project-specific instructions, stored in `.cursor/ru
 **Cost:** Free with Cursor; Team Rules require a Team or Enterprise plan.
 
 **Last checked:** 2026-12-04.
+
+**Recommendation:** Recommended for Cursor users — the current officially supported system, not the deprecated one.
+
+**Verification:** Verified through documentation.

@@ -16,6 +16,10 @@ A free guide covering what a PRD is, who writes it, and the sections a typical o
 
 **Last checked:** 2026-12-04 — page loads, content matches description.
 
+**Recommendation:** Recommended — practical, not theoretical; good first read.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Atlassian: Free Product Requirements Document Template (Confluence)
@@ -33,6 +37,10 @@ A ready-made PRD template inside Confluence, with sections for objective, succes
 **Cost:** Free (Confluence has paid tiers, but the template itself doesn't require one).
 
 **Last checked:** 2026-12-04 — page loads, template sections confirmed.
+
+**Recommendation:** Worth exploring — only if you're already on Confluence; otherwise the template in this repo is lighter.
+
+**Verification:** Verified through documentation.
 
 ---
 
@@ -52,20 +60,28 @@ A short article on the difference between a requirement (the problem, stated wit
 
 **Last checked:** 2026-12-04 — page loads, article content matches description.
 
+**Recommendation:** Recommended — the clearest statement of the single most common PRD mistake.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## GitHub Spec Kit
 
 [github.github.io/spec-kit](https://github.github.io/spec-kit/) · [github.com/github/spec-kit](https://github.com/github/spec-kit)
 
-An open-source toolkit that structures AI-agent coding work around a spec, in stages: specify, plan, tasks, then implement. In Claude Code the commands are `/speckit.specify`, `/speckit.plan`, `/speckit.tasks`, and `/speckit.implement` (an optional `/speckit.constitution` stage sets project-wide rules first) — exact command syntax depends on which agent you're using, so check the Spec Kit docs for yours. Works with Claude, Copilot, Gemini, Codex, and others.
+An open-source toolkit that structures AI-agent coding work around a spec. The full stage chain is: `/speckit.constitution` (sets project-wide rules), `/speckit.specify`, `/speckit.clarify` (resolve ambiguity before planning), `/speckit.plan`, `/speckit.checklist`, `/speckit.tasks`, `/speckit.analyze` (cross-checks the plan/tasks against the spec), `/speckit.implement`, and `/speckit.converge` (final check of the implementation against spec, plan, and tasks). Only `/speckit.specify` is strictly required before `/speckit.plan` — the rest (clarify, checklist, analyze, converge) are quality gates you add when a project has real ambiguity, not mandatory steps. Exact command syntax depends on which agent you're using — Codex CLI in skills mode uses `$speckit-*` instead of `/speckit.*`. Works with Claude, Copilot, Gemini, Codex, and others.
 
 **Why useful:** It's the agent-era version of the same idea this topic is about — write down what you want before the agent starts generating code. Useful if you want that discipline enforced by tooling instead of habit.
 
-**When to use:** On a project where you want the PRD (or a spec derived from it) to directly drive agent task breakdown, not just sit in a docs folder.
+**When to use:** On a project where you want the PRD (or a spec derived from it) to directly drive agent task breakdown, not just sit in a docs folder. The quality-gate stages (clarify, checklist, analyze) earn their cost on projects with real ambiguity — skip them on something simple enough that `/speckit.specify` and `/speckit.plan` already cover it.
 
 **Setup:** `uv tool install specify-cli`, then `specify init <project> --integration <your-agent>`. Commands run inside your coding agent, not the terminal.
 
 **Cost:** Free, open source (MIT).
 
-**Last checked:** 2026-12-04 — docs site and GitHub repo both load, install command and workflow confirmed.
+**Last checked:** 2026-12-04 — docs site and GitHub repo both load; full stage list (including the newer clarify/checklist/analyze/converge stages) confirmed against the official reference.
+
+**Recommendation:** Worth exploring — solid for agent-driven spec work, but the full stage chain is more process than most projects need; start with specify/plan/tasks/implement and add gates only when ambiguity actually shows up.
+
+**Verification:** Verified through documentation.

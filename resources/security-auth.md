@@ -4,7 +4,7 @@
 
 [owasp.org/Top10/2025](https://owasp.org/Top10/2025/)
 
-The most critical web application security risks, ranked, maintained by the OWASP Foundation. Current edition is 2025.
+The most critical web application security risks, ranked, maintained by the OWASP Foundation. The 2025 edition is the latest (see the release-candidate note below).
 
 **Why useful:** It's the reference point nearly every other security guide points back to. Broken Access Control is #1 for the 2025 edition — the single most common way agent-built apps get this wrong.
 
@@ -14,7 +14,11 @@ The most critical web application security risks, ranked, maintained by the OWAS
 
 **Cost:** Free.
 
-**Last checked:** 2026-12-04 — owasp.org/Top10/2025 loads, confirms 2025 is the current edition and Broken Access Control is #1.
+**Last checked:** 2026-12-04 — owasp.org/Top10/2025 loads, confirms Broken Access Control is #1. Note: as of this check, the 2025 edition was published as a release candidate (November 2025, community feedback period), with the final edition expected in 2026 — the ranking and content below are accurate, but treat "2025" as not yet finalized.
+
+**Recommendation:** Recommended — the reference point nearly every other security guide points back to, release-candidate status aside.
+
+**Verification:** Verified through documentation.
 
 ---
 
@@ -34,6 +38,10 @@ The API-specific companion to the general OWASP Top 10 — risks specific to how
 
 **Last checked:** 2026-12-04 — project page loads and confirms it's the current, active OWASP API Security project.
 
+**Recommendation:** Recommended — the two risks it puts first are exactly the two this topic calls out as most common.
+
+**Verification:** Verified through documentation.
+
 ---
 
 ## Better Auth
@@ -51,3 +59,7 @@ A framework-agnostic authentication and authorization library for TypeScript, co
 **Cost:** Free and open source.
 
 **Last checked:** 2026-12-04 — better-auth.com/docs loads, confirms current docs (v1.8 beta, v1.6 stable) and installation instructions.
+
+**Recommendation:** Recommended — handles the parts of auth that are easy to get subtly wrong, for a TypeScript backend.
+
+**Verification:** Verified through documentation.
