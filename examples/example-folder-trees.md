@@ -59,6 +59,8 @@ app/
 └── config/
 ```
 
+Code is grouped by its role in handling a request: data and rules in models, display in views, request handling in controllers.
+
 **When to use:** server-rendered web apps (Rails, Laravel, Django) where the framework already expects this shape — fighting it costs more than it saves.
 
 ## Modular Monolith
@@ -91,6 +93,8 @@ app/
 └── hooks/
 ```
 
+Routes come from the folder structure under `app/`, with UI components and shared helpers kept alongside in their own top-level folders.
+
 **When to use:** Next.js App Router projects of any size — this mirrors the framework's own routing, so it stays close to idiomatic.
 
 ## Node.js API
@@ -104,6 +108,8 @@ src/
 ├── middleware/
 └── config/
 ```
+
+Code is grouped by technical role, same idea as Layered above but sized for a focused API rather than a full app.
 
 **When to use:** a small-to-medium REST API where a flat, layer-based split is still easy to navigate and the team isn't ready for feature folders yet.
 
@@ -120,5 +126,7 @@ my_project/
 ├── pyproject.toml
 └── README.md
 ```
+
+The package code sits inside an inner folder matching the project name, separate from tests and project metadata.
 
 **When to use:** this is the standard "src layout" the Python packaging docs recommend — use it for anything you might eventually publish or install as a package, not just run as a script.
