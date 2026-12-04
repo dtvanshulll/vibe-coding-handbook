@@ -8,8 +8,6 @@
 <details>
 <summary><h3>What is this about?</h3></summary>
 
-*Nobody sees your plumbing either, until it floods the kitchen.*
-
 The backend is the server-side code: request handling, business logic, talking to the database, calling other services, sending a response back. The part users never see but depend on for everything the frontend shows them.
 
 </details>

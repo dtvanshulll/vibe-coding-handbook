@@ -77,6 +77,36 @@ Other tools, with setup and price notes: [full notes](../../../resources/skills-
 </details>
 
 <details>
+<summary><h3>Where can I find MCP servers?</h3></summary>
+
+An **MCP server** is a plug that lets your AI use something outside the chat, like a browser or your GitHub account. *Finally, it can break things in more places.*
+
+**Big lists on GitHub**
+
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (MIT): a large list sorted by topic.
+- [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) (MIT): another list, good for a second look.
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) (check license): example servers from the people behind MCP.
+
+**Good ones to try first**
+
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) (Apache-2.0): lets your AI use a web browser.
+- [github/github-mcp-server](https://github.com/github/github-mcp-server) (MIT): lets your AI work with your GitHub.
+- [upstash/context7](https://github.com/upstash/context7) (MIT): feeds your AI up-to-date instructions for coding tools. It connects to an online service, so check its limits.
+
+**Search websites**
+
+- [Official MCP Registry](https://registry.modelcontextprotocol.io): the project's own directory.
+- [Glama](https://glama.ai/mcp/servers): a large directory you can search.
+- [mcp.so](https://mcp.so): a community-run directory.
+- [Smithery](https://smithery.ai): another directory.
+
+> Being on a list doesn't make a server safe. It can see and do whatever you allow, so read what it asks for before connecting it.
+
+*GitHub repos and licenses checked on 2026-12-04; websites only checked to load, and their prices weren't checked. Nothing here was installed or tested.*
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > **Installing a skill without reading what it actually does.** Skills run with full agent permissions — a bad one can do real damage, not just give bad advice.

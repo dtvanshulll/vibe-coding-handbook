@@ -8,8 +8,6 @@
 <details>
 <summary><h3>What is this about?</h3></summary>
 
-Because you never told it which app to look like.
-
 A design system is the rules that keep an app looking and feeling like one product: a fixed set of colors, type sizes, spacing values, and reusable components, written down somewhere an agent can read them.
 
 </details>
@@ -18,6 +16,21 @@ A design system is the rules that keep an app looking and feeling like one produ
 <summary><h3>Why bother?</h3></summary>
 
 Without one, every screen an agent builds picks its own shade of blue and its own button style. You end up with ten versions of the same component and no name for any of them — *a design system of one, several times over.* A written design system gives the agent a single source to match instead of guessing from the last file it saw.
+
+</details>
+
+<details>
+<summary><h3>Why should I make a DESIGN.md file?</h3></summary>
+
+A **DESIGN.md** is a plain text file that tells your AI what your app should look like: colors, fonts, spacing, buttons.
+
+- **The AI stops guessing.** Without the file, every new screen is a surprise party nobody asked for.
+- **Screens match each other.** Page one and page nine look like the same app.
+- **You stop repeating yourself.** Write "buttons are blue" once instead of forever.
+- **Changes are easy.** Edit the file, then ask the AI to update the screens to match.
+- **It travels.** It's just text, so you can hand it to a different AI tool.
+
+*Is it magic? No. The AI can still ignore it, so check the result with your actual eyes.*
 
 </details>
 
@@ -69,6 +82,32 @@ Review this component against my design.md and flag every value — a color, a f
 Other tools, with setup and price notes: [full notes](../../../resources/ui-ux-design-systems.md).
 
 See [Example Design Tokens](../../../examples/example-design-tokens.md) for a real, small token set to hand an agent instead of letting it invent colors on the fly.
+
+</details>
+
+<details>
+<summary><h3>Where can I get ready-made DESIGN.md files?</h3></summary>
+
+*Why stare at a blank file when other people have already suffered for you?*
+
+**On GitHub**
+
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (MIT): a big collection based on the look of well-known developer websites. Start here.
+- [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) (MIT): a list of design files and design skills in different styles.
+- [google-labs-code/design.md](https://github.com/google-labs-code/design.md) (Apache-2.0): the rulebook for how to write the file.
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT): not a file collection, but an add-on that helps your AI pick a design.
+
+**On the web**
+
+- [getdesign.md](https://getdesign.md): browse a collection of design files.
+- [designmd.ai](https://designmd.ai): another place to browse design files.
+- [Google Stitch docs](https://stitch.withgoogle.com/docs/design-md/overview): a plain explanation of what the file is.
+
+**How to use one:** copy the file into your project folder, then tell your AI: "Follow DESIGN.md for every screen."
+
+> Borrow the style, not the identity. Don't use another company's name or logo, or make your app look like it's theirs.
+
+*GitHub repos and licenses checked on 2026-12-04; websites only checked to load, and their prices weren't checked. Nothing here was installed or tested.*
 
 </details>
 

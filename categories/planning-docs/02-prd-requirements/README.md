@@ -8,8 +8,6 @@
 <details>
 <summary><h3>What is this about?</h3></summary>
 
-Yes. Unless your development strategy is *"I'll figure it out while breaking things."*
-
 A PRD (product requirements document) is a short written answer to three questions: what problem you're solving, who has it, and what "done" looks like. It turns the idea from topic 01 into something specific enough that someone — you, an agent, a teammate — can build from it without guessing.
 
 </details>

@@ -8,8 +8,6 @@
 <details>
 <summary><h3>What is this about?</h3></summary>
 
-*It's the fastest part to build. That's exactly the problem.*
-
 The frontend is the part of the app a user actually sees and clicks: components, layout, state, and the styling that ties them together. An agent can generate a working screen in minutes — and will happily generate ten screens in ten slightly different styles if you let it.
 
 </details>

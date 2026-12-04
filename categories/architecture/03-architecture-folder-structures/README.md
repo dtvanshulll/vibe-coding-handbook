@@ -8,8 +8,6 @@
 <details>
 <summary><h3>What is this about?</h3></summary>
 
-It will *figure something out* — that's not the same as figuring out something good.
-
 Architecture is how you organize code into folders and layers, and which rules govern what's allowed to depend on what. The architecture is the rules; the folder structure is just where the proof of those rules lives on disk.
 
 </details>
