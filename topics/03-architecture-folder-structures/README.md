@@ -14,7 +14,7 @@ Right after the PRD, before the first line of real feature code. Revisit it when
 
 ## What should it contain?
 
-A chosen pattern (Layered, Clean Architecture, Feature-Based, Domain-Driven Design, MVC, MVVM, Modular Monolith, Microservices, or Monolithic) and a folder tree that reflects it. Two examples inline below; the rest, plus stack-specific trees for React/Next.js, Node.js, and Python, are in [`../../examples/example-folder-trees.md`](../../examples/example-folder-trees.md).
+A chosen pattern — common ones include Layered, Clean Architecture, Feature-Based, Domain-Driven Design, MVC, MVVM, Modular Monolith, Microservices, and Monolithic — and a folder tree that reflects it. Two examples inline below; trees for Layered, Clean Architecture, Feature-Based, MVC, and Modular Monolith, plus stack-specific examples for React/Next.js, Node.js, and Python, are in [`../../examples/example-folder-trees.md`](../../examples/example-folder-trees.md).
 
 **Feature-Based** (good fit for products with many independent features worked on in parallel):
 
@@ -50,11 +50,10 @@ Have the agent propose a structure from your requirements, then check its reason
 - "Given this PRD: [paste it], suggest a folder structure. Tell me which pattern it's based on and why, not just the tree."
 - "I have one developer and expect to add 3-4 features over the next few months. Is Feature-Based overkill here, or does Layered actually fit better?"
 - "Here's my current folder structure: [paste it]. Where does it violate its own pattern — anything reaching across layers it shouldn't?"
-- "I'm building on Laravel. What does idiomatic Laravel structure look like, and where would custom business logic actually live without fighting the framework?"
 
 ## Which tools/skills/resources help?
 
-See `resources/architecture-folder-structures.md` for the current list — references on the major patterns and starter templates for common stacks. Check that file for setup and cost details before using any of them.
+See [`resources/architecture-folder-structures.md`](../../resources/architecture-folder-structures.md) for the current list — references on the major patterns and starter templates for common stacks. Check that file for setup and cost details before using any of them.
 
 ## What mistakes should we avoid?
 
@@ -66,4 +65,4 @@ Match the pattern to the project, not the other way around. A single-user tool o
 
 ## What's next?
 
-Once the structure is decided, move to UI/UX design systems — the visual and interaction conventions that sit on top of whatever architecture you've chosen.
+Once the structure is decided, move to [UI/UX design systems](../04-ui-ux-design-systems/README.md) (coming soon) — the visual and interaction conventions that sit on top of whatever architecture you've chosen. Until that topic is written, revisit the [example folder trees](../../examples/example-folder-trees.md) and [architecture resources](../../resources/architecture-folder-structures.md) once you've picked a pattern.

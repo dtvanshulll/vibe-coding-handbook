@@ -26,7 +26,7 @@ Use the agent to do the boring research legwork, then push back on the results y
 
 ## Which tools/skills/resources help?
 
-See `resources/product-planning.md` for the current list — a lean canvas tool for sketching the business side, a customer-interview method, and a competitor-research method. Check that file for setup and cost details before using any of them.
+See [`resources/product-planning.md`](../../resources/product-planning.md) for the current list — a lean canvas tool for sketching the business side, a customer-interview method, and a competitor-research method. Check that file for setup and cost details before using any of them.
 
 ## What mistakes should we avoid?
 
@@ -34,8 +34,8 @@ Skipping straight to tech choices because a stack feels familiar. Researching co
 
 ## Recommended approach
 
-Write the problem statement first, by hand, in one or two sentences. Then spend no more than an hour having the agent help you find and summarize 2-4 competing products. If the problem and audience still feel solid after that, decide whether this needs a PRD (most things with more than one future user do) or you can go straight to a design doc for something you're the only user of.
+Write the problem statement first, by hand, in one or two sentences. Then spend no more than an hour having the agent help you find and summarize 2-4 competing products. If the problem and audience still feel solid after that, decide whether this needs a PRD (most things with more than one future user do) or you can go straight to an architecture sketch (see [Architecture & Folder Structures](../03-architecture-folder-structures/README.md)) for something you're the only user of.
 
 ## What's next?
 
-If the project needs a written spec, write a PRD — plain language, one page, covering the problem, who it's for, and what "done" looks like. From there, move on to architecture: how the code will actually be organized.
+If the project needs a written spec, write a [PRD](../02-prd-requirements/README.md) — plain language, one page, covering the problem, who it's for, and what "done" looks like. From there, move on to [architecture](../03-architecture-folder-structures/README.md): how the code will actually be organized.

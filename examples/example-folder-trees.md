@@ -95,7 +95,7 @@ app/
 
 Routes come from the folder structure under `app/`, with UI components and shared helpers kept alongside in their own top-level folders.
 
-**When to use:** Next.js App Router projects of any size — this mirrors the framework's own routing, so it stays close to idiomatic.
+**When to use:** a common App Router layout — this mirrors the framework's own routing, so it stays close to idiomatic. Next.js doesn't mandate a single strategy, so treat this as a solid default, not the only correct shape.
 
 ## Node.js API
 
@@ -127,6 +127,6 @@ my_project/
 └── README.md
 ```
 
-The package code sits inside an inner folder matching the project name, separate from tests and project metadata.
+The package code sits inside an inner folder matching the project name, separate from tests and project metadata. This is the flat layout — simpler than the `src/` layout the PyPA packaging tutorial demonstrates, but it can let tests accidentally import uninstalled code straight from the working directory instead of the installed package.
 
-**When to use:** this is the standard "src layout" the Python packaging docs recommend — use it for anything you might eventually publish or install as a package, not just run as a script.
+**When to use:** small projects or scripts you aren't publishing yet. For anything you expect to package and install, switch to the `src/` layout from the PyPA tutorial instead.

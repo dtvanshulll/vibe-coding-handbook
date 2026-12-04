@@ -76,7 +76,7 @@ Official documentation on Next.js App Router folder and file conventions, plus s
 
 [packaging.python.org/en/latest/tutorials/packaging-projects](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
 
-The official tutorial for structuring and packaging a Python project, including the recommended `src/` layout used in the Python example tree in this repo's `examples/example-folder-trees.md`.
+The official tutorial for structuring and packaging a Python project, including the `src/` layout it demonstrates. This repo's Python example tree in `examples/example-folder-trees.md` uses the simpler flat layout instead — see that file for when each one fits.
 
 **Why useful:** Authoritative source for the Python packaging ecosystem, kept current by the people who maintain `pip` and `pyproject.toml` tooling.
 

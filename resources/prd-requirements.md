@@ -58,7 +58,7 @@ A short article on the difference between a requirement (the problem, stated wit
 
 [github.github.io/spec-kit](https://github.github.io/spec-kit/) · [github.com/github/spec-kit](https://github.com/github/spec-kit)
 
-An open-source toolkit that structures AI-agent coding work around a spec: `/speckit.specify` writes the spec, `/plan` and `/tasks` break it into work, then an agent implements against it. Works with Claude, Copilot, Gemini, Codex, and others.
+An open-source toolkit that structures AI-agent coding work around a spec, in stages: specify, plan, tasks, then implement. In Claude Code the commands are `/speckit.specify`, `/speckit.plan`, `/speckit.tasks`, and `/speckit.implement` (an optional `/speckit.constitution` stage sets project-wide rules first) — exact command syntax depends on which agent you're using, so check the Spec Kit docs for yours. Works with Claude, Copilot, Gemini, Codex, and others.
 
 **Why useful:** It's the agent-era version of the same idea this topic is about — write down what you want before the agent starts generating code. Useful if you want that discipline enforced by tooling instead of habit.
 
