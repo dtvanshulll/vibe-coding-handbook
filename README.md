@@ -1,8 +1,24 @@
+<div align="center">
+
 # Vibe Coding Handbook
 
-A curated knowledge base for building software with AI coding agents (Claude Code, Codex, Cursor).
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Build+smarter.+Ship+better.;What's+actually+worth+using%2C+and+why." alt="Build smarter. Ship better. — what's actually worth using, and why." />
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-38BDF8)](LICENSE)
+![Topics](https://img.shields.io/badge/topics-17-38BDF8)
+![No fluff](https://img.shields.io/badge/no%20fluff-verified%20links%20only-38BDF8)
+
+</div>
+
+### Do I actually need this handbook?
+
+*Technically no. You could also just ask an AI agent to "build me an app" and see what happens.* Good luck.
+
+A curated knowledge base for building software with AI coding agents (Claude Code, Codex, Cursor) — not another "10 ChatGPT prompts that will change your life" list.
 
 It answers two questions: **what's actually worth using**, and **how do you use it in a real project**. Not a tutorial series — a reference you come back to per topic.
+
+> **Accessibility note:** the banner above is a short typing animation. If it doesn't render or you prefer no motion, the full text is in its image `alt` attribute — no information lives only in the animation.
 
 ## Categories
 
@@ -34,7 +50,14 @@ Each topic page tells you what's worth using and why, with real setup steps — 
 
 ## How entries get evaluated
 
-Every tool or resource in here is checked for whether it actually works, whether it's still maintained, and whether it's genuinely free or has hidden costs — not picked by star count. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the standard.
+<details>
+<summary><strong>Isn't this just a list of GitHub links?</strong></summary>
+
+<br>
+
+No — a list of links is what you'd get from a search bar. Every tool or resource in here is checked for whether it actually works, whether it's still maintained, and whether it's genuinely free or has hidden costs behind an API key — not picked because it has the most stars. Full standard: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+</details>
 
 ## License
 
