@@ -18,8 +18,6 @@ A curated knowledge base for building software with AI coding agents (Claude Cod
 
 It answers two questions: **what's actually worth using**, and **how do you use it in a real project**. Not a tutorial series — a reference you come back to per topic.
 
-> **Accessibility note:** the banner above is a short typing animation. If it doesn't render or you prefer no motion, the full text is in its image `alt` attribute — no information lives only in the animation.
-
 ## Categories
 
 **Planning & Docs** — [Product Planning](categories/planning-docs/01-product-planning/README.md) · [PRD & Requirements](categories/planning-docs/02-prd-requirements/README.md)
