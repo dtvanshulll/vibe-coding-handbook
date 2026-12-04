@@ -1,5 +1,16 @@
 # Resources: Database & API Design
 
+## Prisma vs. Drizzle — which ORM?
+
+| | Prisma | Drizzle |
+|---|---|---|
+| Schema | Custom `.prisma` file, generates a client | Plain TypeScript, no generation step |
+| SQL visibility | Abstracted behind the generated client | Close to the SQL you'd write by hand |
+| Best for | Teams that want batteries-included tooling (Prisma Studio, strong docs) | Projects where you want to see exactly what query runs, or avoid Prisma's generated-client build step |
+| Switching cost | Don't switch mid-project without a specific complaint | Same — this isn't a "just use the new one" call |
+
+Both are actively maintained and free. Pick one early and don't relitigate it without a real reason.
+
 ## PostgreSQL Documentation
 
 [postgresql.org/docs](https://www.postgresql.org/docs/)

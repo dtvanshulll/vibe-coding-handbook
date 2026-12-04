@@ -30,6 +30,8 @@ Use the agent to draft the file from a project it can already see, then correct 
 
 See [`resources/agent-configuration.md`](../../../resources/agent-configuration.md) for the current list — Claude Code's own memory docs, the shared AGENTS.md spec other agents also read, and Cursor's rules system. Check that file for setup and cost details before using any of them.
 
+See [Example Agent Configuration](../../../examples/example-agent-config.md) for what an actual one looks like instead of a blank page.
+
 ## What mistakes should we avoid?
 
 Writing a long file full of generic advice ("write clean code") that tells the agent nothing it didn't already know — it's wallpaper, not instruction. Letting the file go stale after a refactor, so it actively misleads the agent instead of helping it.

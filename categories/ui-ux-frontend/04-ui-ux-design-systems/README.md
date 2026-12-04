@@ -30,6 +30,8 @@ Have the agent extract rules from what's already built instead of inventing new 
 
 See [`resources/ui-ux-design-systems.md`](../../../resources/ui-ux-design-systems.md) for the current list — a component library you can copy into your own codebase, and the CSS framework most of those components are built on. Check that file for setup and cost details before using any of them.
 
+See [Example Design Tokens](../../../examples/example-design-tokens.md) for a real, small token set to hand an agent instead of letting it invent colors on the fly.
+
 ## What mistakes should we avoid?
 
 Writing a 50-section design system before you've built anything, then ignoring it once real screens force compromises. Letting every new component invent its own spacing value because writing it down felt like overhead. Treating the design system as decoration instead of as the thing that keeps an agent from re-inventing a button every time you ask for one.
