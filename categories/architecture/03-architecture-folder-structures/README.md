@@ -138,7 +138,7 @@ Other tools, with setup and price notes: [full notes](../../../resources/archite
 4. **Build one feature from screen to saved data** before starting the next.
 5. **Say what each task may and must not change.**
 
-Ready to fill in: [task list](../../../templates/project-docs/tasks.md) and [folder layout](../../../templates/project-docs/design.md).
+Ready to fill in: [task list](../../../skills/vibe-docs/templates/tasks.md) and [folder layout](../../../skills/vibe-docs/templates/design.md).
 
 </details>
 

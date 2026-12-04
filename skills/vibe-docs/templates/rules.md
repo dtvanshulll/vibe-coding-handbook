@@ -2,6 +2,9 @@
 
 Copy these into `CLAUDE.md` or `AGENTS.md`, then change them to fit.
 
+## Order of work
+Idea, documents, plan, build one task, test, audit, ship. No code before the goal and requirements are agreed.
+
 ## Do
 - Read the files in `docs` first
 - Ask when something is unclear

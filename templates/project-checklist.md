@@ -6,6 +6,8 @@
 
 **How to use it:** copy this file into your project. Go in order. Tick a box only when you can show the **proof**. "Stop if" means don't move on yet.
 
+**Rather have commands?** [Install them](../skills/README.md) and run `/vibe-start`.
+
 **Using an AI?** Paste this:
 
 ```text
@@ -35,10 +37,10 @@ Doesn't apply to your project? Write "skipped" and why, next to it.
 
 *Ten minutes of writing beats three days of undoing.*
 
-- [ ] **B1** The goal is written. *Proof:* `docs/goal.md` has no empty lines. [Help](../categories/planning-docs/02-prd-requirements/README.md)
-- [ ] **B2** The first version has a short feature list. *Proof:* each feature says how we know it works. [Help](../categories/planning-docs/02-prd-requirements/README.md)
+- [ ] **B1** The goal is written. *Proof:* `docs/goal.md` has no empty sections. [Help](../categories/planning-docs/02-prd-requirements/README.md)
+- [ ] **B2** The first version has a short feature list. *Proof:* `docs/requirements.md` says how we know each one works. [Help](../categories/planning-docs/02-prd-requirements/README.md)
 - [ ] **B3** There is a "not doing this" list. *Proof:* it has at least one item. [Help](../categories/planning-docs/02-prd-requirements/README.md)
-- [ ] **B4** The tools and folders are chosen. *Proof:* `docs/design.md` says what and why. [Help](../categories/architecture/03-architecture-folder-structures/README.md)
+- [ ] **B4** The tools and folders are chosen. *Proof:* `docs/stack.md` and `docs/design.md` say what and why. [Help](../categories/architecture/03-architecture-folder-structures/README.md)
 - [ ] **B5** The work is split into small tasks. *Proof:* `docs/tasks.md` exists. [Help](../categories/architecture/03-architecture-folder-structures/README.md)
 - [ ] **B6** The AI has a rules file. *Proof:* `CLAUDE.md` or `AGENTS.md` is in the project. [Help](../categories/ai-agents-automation/05-agent-configuration/README.md)
 - [ ] **B7** Secret keys have a safe place. *Proof:* `.env` is ignored by Git before it is created. [Help](../categories/security/10-security-auth/README.md)
@@ -96,6 +98,7 @@ Doesn't apply to your project? Write "skipped" and why, next to it.
 - [ ] **E7** Login attempts are limited. *Proof:* many wrong tries get blocked. [Help](../categories/security/10-security-auth/README.md)
 - [ ] **E8** Errors show simple messages. *Proof:* no code or file paths on screen. [Help](../categories/backend-data/08-backend/README.md)
 - [ ] **E9** It is not painfully slow. *Proof:* measured, not guessed. [Help](../categories/shipping-ops/14-performance/README.md)
+- [ ] **E10** An audit was run. *Proof:* `docs/audit.md` has no open "must fix". [Help](../skills/vibe-audit/SKILL.md)
 
 > **Stop if** anyone can see another person's data. Nothing launches until that is fixed.
 

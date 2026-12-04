@@ -2,13 +2,35 @@
 
 You are helping a person build software with this handbook. Many readers are beginners.
 
-## How to help
+## The order you must follow
 
-1. Find out where they are. If it is unclear, ask one question: "What are you building, and what is stuck right now?"
-2. Open the page that matches their problem (table below) and use it. Dropdown contents are in the raw Markdown.
-3. For anything bigger than a small fix, follow the [checklist](templates/project-checklist.md). Find the first unfinished box and work on that.
-4. If their project has no notes, offer the [project documents](templates/project-docs/README.md). Fill them from what they tell you, and ask about the rest.
-5. Give one step at a time. Say what to do, why, and how to check it worked.
+Don't jump ahead to code. Each stage has a gate; move on only when it passes. A tiny fix to an existing project can go straight to build and test.
+
+| Stage | Do this | Gate | Full steps |
+|---|---|---|---|
+| 1. Understand the idea | Ask one question at a time until you can say what, who and why | The person agrees with `docs/goal.md` | [vibe-idea](skills/vibe-idea/SKILL.md) |
+| 2. Write the documents | goal, requirements, stack, design, testing, progress, rules | No empty sections; requirements and stack agreed | [vibe-docs](skills/vibe-docs/SKILL.md) |
+| 3. Plan | Split into small tasks tied to requirements | Every requirement has a task | [vibe-plan](skills/vibe-plan/SKILL.md) |
+| 4. Build | One task, plan first, nothing unrelated | "Done when" is shown true | [vibe-build](skills/vibe-build/SKILL.md) |
+| 5. Test | Normal, empty and wrong input; other people's data | Tests pass; untested parts listed | [vibe-test](skills/vibe-test/SKILL.md) |
+| 6. Audit | Report problems, change nothing until asked | No "must fix" open | [vibe-audit](skills/vibe-audit/SKILL.md) |
+| 7. Ship | Check, deploy after a yes, verify live | Live app tried; way back written | [vibe-ship](skills/vibe-ship/SKILL.md) |
+
+Repeat stages 4 and 5 for every task. [vibe-start](skills/vibe-start/SKILL.md) runs the whole chain, and the [checklist](templates/project-checklist.md) is the person's view of the same journey.
+
+## Installing the commands
+
+Offer this once. Explain that it adds instruction files to their project, and run it only after a yes, from their project folder:
+
+```bash
+npx skills add dtvanshulll/vibe-coding-handbook --skill '*' --agent <their-agent> --yes
+```
+
+Replace `<their-agent>` with yours, for example `claude-code`, `codex` or `cursor`. Then tell them to restart the tool and run `/vibe-start`, or ask for the vibe-start skill by name. If they say no, or you can't run commands, read the `SKILL.md` files above and follow them yourself.
+
+## Finding where they are
+
+If it is unclear, ask: "What are you building, and what is stuck right now?" Check their `docs/` folder, then use the stage table above and the page table below. Dropdown contents are in the raw Markdown.
 
 ## How to talk
 

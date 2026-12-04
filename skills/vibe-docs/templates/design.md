@@ -1,13 +1,6 @@
 # How it is built
 
-**Tools chosen, and why:**
-
-| Part | Tool | Why |
-|---|---|---|
-| Screens | | |
-| Server | | |
-| Database | | |
-| Hosting | | |
+Tools are listed in [stack.md](stack.md).
 
 **Folders** (change to match your project):
 
