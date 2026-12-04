@@ -1,47 +1,93 @@
-# UI/UX Design & Design Systems
+# Make your app look good
 
-## Why does my agent-built app look like five apps stitched together?
+*Another purple gradient. How brave.*<br>
+*Here's how to look like you made a decision.*
+
+[← Back to home](../../../README.md)
+
+<details>
+<summary><h3>What is this about?</h3></summary>
 
 Because you never told it which app to look like.
 
 A design system is the rules that keep an app looking and feeling like one product: a fixed set of colors, type sizes, spacing values, and reusable components, written down somewhere an agent can read them.
 
-## Why do we need it?
+</details>
+
+<details>
+<summary><h3>Why bother?</h3></summary>
 
 Without one, every screen an agent builds picks its own shade of blue and its own button style. You end up with ten versions of the same component and no name for any of them — *a design system of one, several times over.* A written design system gives the agent a single source to match instead of guessing from the last file it saw.
 
-## When do we create it?
+</details>
+
+<details>
+<summary><h3>When should I do it?</h3></summary>
 
 Once the product has more than two or three screens, or once you're handing UI work to an agent across multiple sessions. A single landing page doesn't need one — pick a look and build it. Start one as soon as a second screen needs to match the first.
 
-## What should it contain?
+</details>
+
+<details>
+<summary><h3>What do I need?</h3></summary>
 
 A short `design.md`: your color palette (with hex values, not just names), your type scale, your spacing unit, and a list of the components you've already built with a one-line note on what each one is for. Keep it to what you've actually decided — don't pre-write rules for components that don't exist yet.
 
-## How can AI help?
+</details>
+
+<details>
+<summary><h3>Can the AI help me?</h3></summary>
 
 Have the agent extract rules from what's already built instead of inventing new ones from scratch.
 
-- "Look at these three components I already have: [paste them]. Write a design.md that describes the colors, spacing, and type choices they actually use — don't add anything I haven't already built."
-- "I'm about to build a new settings page. Here's my design.md: [paste it]. Tell me which existing components I should reuse instead of writing new ones."
-- "Review this component against my design.md and flag every value — a color, a font size, a spacing number — that doesn't match what's already defined."
+```text
+Look at these three components I already have: [paste them]. Write a design.md that describes the colors, spacing, and type choices they actually use — don't add anything I haven't already built.
+```
 
-## Which tools/skills/resources help?
+```text
+I'm about to build a new settings page. Here's my design.md: [paste it]. Tell me which existing components I should reuse instead of writing new ones.
+```
 
-See [`resources/ui-ux-design-systems.md`](../../../resources/ui-ux-design-systems.md) for the current list — a component library you can copy into your own codebase, and the CSS framework most of those components are built on. Check that file for setup and cost details before using any of them.
+```text
+Review this component against my design.md and flag every value — a color, a font size, a spacing number — that doesn't match what's already defined.
+```
+
+</details>
+
+<details>
+<summary><h3>What free stuff can help?</h3></summary>
+
+| I want to... | Free repo | Or try |
+|---|---|---|
+| Ready-made pieces to copy | [shadcn/ui](https://github.com/shadcn-ui/ui) (MIT) | [daisyui](https://github.com/saadeghi/daisyui) (MIT) |
+| A full set of ready components | [mantine](https://github.com/mantinedev/mantine) (MIT) | [heroui](https://github.com/heroui-inc/heroui) (Apache-2.0) |
+| Pieces that work with a keyboard | [Radix Primitives](https://github.com/radix-ui/primitives) (MIT) | [mantine](https://github.com/mantinedev/mantine) (MIT) |
+| Icons that aren't emoji | [lucide](https://github.com/lucide-icons/lucide) (check license) | - |
+
+*Free code, not free everything: hosted versions may cost money. Existence, license and archive status checked on GitHub on 2026-12-04; not installed or tested here.*
+
+Other tools, with setup and price notes: [full notes](../../../resources/ui-ux-design-systems.md).
 
 See [Example Design Tokens](../../../examples/example-design-tokens.md) for a real, small token set to hand an agent instead of letting it invent colors on the fly.
 
-## What mistakes should we avoid?
+</details>
+
+<details>
+<summary><h3>What usually goes wrong?</h3></summary>
 
 Writing a 50-section design system before you've built anything, then ignoring it once real screens force compromises. Letting every new component invent its own spacing value because writing it down felt like overhead. Treating the design system as decoration instead of as the thing that keeps an agent from re-inventing a button every time you ask for one.
 
 > A design system nobody follows is just a Figma file with extra steps.
 
-## Recommended approach
+</details>
+
+<details>
+<summary><h3>So what should I actually do?</h3></summary>
 
 Build your first two or three real screens first, then write `design.md` from what they actually have in common — colors, spacing, type. Update it each time you add a genuinely new pattern, not each time you build a new page. Keep it short enough that you'd actually paste the whole thing into a prompt.
 
-## What's next?
+</details>
 
-Once you have a design system an agent can follow, move on to [agent configuration](../../ai-agents-automation/05-agent-configuration/README.md) — the files that tell the agent how to work in this specific project, design system included.
+---
+
+**Next:** Once you have a design system an agent can follow, move on to [agent configuration](../../ai-agents-automation/05-agent-configuration/README.md) — the files that tell the agent how to work in this specific project, design system included.

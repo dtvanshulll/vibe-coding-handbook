@@ -66,6 +66,17 @@ Here's my one-paragraph pitch: [paste it]. Rewrite it in plain language, cut any
 <details>
 <summary><h3>What can help me do this?</h3></summary>
 
+*Free stuff first, because your idea hasn't earned a budget yet.*
+
+| I want to... | Free repo | Or try |
+|---|---|---|
+| Sketch the idea | [excalidraw](https://github.com/excalidraw/excalidraw) (MIT) | [mermaid](https://github.com/mermaid-js/mermaid) (MIT) |
+| Keep notes and research | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (AGPL-3.0) | [AFFiNE](https://github.com/toeverything/AFFiNE) (check license) |
+
+*Free code, not free everything: hosted versions may cost money. Existence, license and archive status checked on GitHub on 2026-12-04; not installed or tested here.*
+
+**Other options, not repos:**
+
 | I want to... | Use this | Price |
 |---|---|---|
 | Sum up my idea on one page | [Lean Canvas](https://leanstack.com) | Method is free; check tool pricing |

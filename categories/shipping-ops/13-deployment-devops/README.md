@@ -1,10 +1,19 @@
-# Deployment & DevOps
+# Put your app online
 
-## What is it?
+*"It works on my machine" is lovely news.*<br>
+*Sadly, your machine isn't for sale.*
+
+[← Back to home](../../../README.md)
+
+<details>
+<summary><h3>What is this about?</h3></summary>
 
 Getting the thing you built onto a server where other people can actually use it, and setting up the checks that run automatically every time you change it.
 
-## Can't I just copy the files over by hand?
+</details>
+
+<details>
+<summary><h3>Why bother?</h3></summary>
 
 You can. *You can also perform surgery with a butter knife.* Both work, right up until they don't — a manual deploy fails quietly and differently every time.
 
@@ -13,36 +22,73 @@ You can. *You can also perform surgery with a butter knife.* Both work, right up
 | Consistency | Different every time | Same steps every time |
 | Catches a failing test first | No | Yes |
 
-## When do we create it?
+</details>
+
+<details>
+<summary><h3>When should I do it?</h3></summary>
 
 Set up the simplest possible deploy as soon as you have something worth showing someone, even a one-page version. Add automated checks (tests running on every push) once more than one person touches the code, or once a broken deploy would actually cost you something.
 
-## What should it contain?
+</details>
+
+<details>
+<summary><h3>What do I need?</h3></summary>
 
 A documented way to go from your code to a running app: where it's hosted, what environment variables it needs, and what happens automatically on push (run tests, then deploy, or just deploy). Secrets live in the hosting platform's environment variable settings, never committed to the repo.
 
-## How can AI help?
+</details>
+
+<details>
+<summary><h3>Can the AI help me?</h3></summary>
 
 Use the agent to write the repetitive config, then read it yourself before trusting it with your credentials.
 
-- "Write a GitHub Actions workflow that runs `[test command]` on every pull request and fails the check if tests fail. Don't add a deploy step yet."
-- "Here's my project's structure [paste it or describe it]. What's the simplest way to deploy this, and what would I regret skipping for a project only I use right now?"
-- "Review this deploy config for anything that looks like a secret or credential that shouldn't be committed."
+```text
+Write a GitHub Actions workflow that runs `[test command]` on every pull request and fails the check if tests fail. Don't add a deploy step yet.
+```
 
-## Which tools/skills/resources help?
+```text
+Here's my project's structure [paste it or describe it]. What's the simplest way to deploy this, and what would I regret skipping for a project only I use right now?
+```
 
-See [`resources/deployment-devops.md`](../../../resources/deployment-devops.md) for the current list — a hosting platform and a CI tool. Check that file for setup and cost details before using any of them.
+```text
+Review this deploy config for anything that looks like a secret or credential that shouldn't be committed.
+```
 
-## What mistakes should we avoid?
+</details>
+
+<details>
+<summary><h3>What free stuff can help?</h3></summary>
+
+| I want to... | Free repo | Or try |
+|---|---|---|
+| Run your own hosting dashboard | [coolify](https://github.com/coollabsio/coolify) (Apache-2.0) | [dokploy](https://github.com/Dokploy/dokploy) (check license) |
+| A smaller do-it-yourself host | [dokku](https://github.com/dokku/dokku) (MIT) | [caddy](https://github.com/caddyserver/caddy) (Apache-2.0) |
+| Run the same setup anywhere | [compose](https://github.com/docker/compose) (Apache-2.0) | - |
+| Try GitHub's automatic checks on your computer | [act](https://github.com/nektos/act) (MIT) | - |
+
+*Free code, not free everything: hosted versions may cost money. Existence, license and archive status checked on GitHub on 2026-12-04; not installed or tested here.*
+
+Other tools, with setup and price notes: [full notes](../../../resources/deployment-devops.md).
+
+</details>
+
+<details>
+<summary><h3>What usually goes wrong?</h3></summary>
 
 > **Committing a `.env` file with real secrets in it** will happen to someone reading this. Don't let it be you.
 
 Deploying by hand every time instead of automating it once the manual steps repeat a third time. Adding a complex CI/CD pipeline to a project with one user and no collaborators — that's effort better spent elsewhere. Skipping a staging/preview step and testing changes directly on what users see.
 
-## Recommended approach
+</details>
+
+<details>
+<summary><h3>So what should I actually do?</h3></summary>
 
 Start with the hosting platform's own simplest path (a CLI command or a git push) before reaching for a custom pipeline. Add an automated test run on every pull request as soon as a second person touches the code, or as soon as a bad deploy would actually hurt. Keep secrets in the platform's environment settings from day one — retrofitting that later means rotating every credential that was ever committed.
 
-## What's next?
+</details>
 
-Once it's live, check it's actually fast enough and doesn't waste resources: see [Performance & Optimization](../14-performance/README.md).
+---
+
+**Next:** Once it's live, check it's actually fast enough and doesn't waste resources: see [Performance & Optimization](../14-performance/README.md).
