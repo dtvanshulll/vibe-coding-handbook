@@ -1,5 +1,35 @@
 # Curated GitHub Repositories & Resources
 
-This topic will cover a directory of vetted tools and repos.
+## What is this?
 
-**Status:** coming soon — not yet written.
+A short list of places to find more tools, skills, and repos for building software with AI coding agents — beyond what's linked in the other 16 topics. Not a complete directory. Just real, currently-maintained things worth knowing about.
+
+## How to use it
+
+Start with whichever group matches what you're missing right now. Check each entry's own repo or site for setup — this page just tells you what it is and why it's here.
+
+## Skill marketplaces & CLIs
+
+**[skills.sh](https://skills.sh)** — An open directory for installable agent skills, with a CLI (`npx skills`) that works across Claude Code, Codex, Cursor, and others. `npx skills find <query>` searches; `npx skills add <owner/repo@skill>` installs. This is the actual tool used to add skills to this repo while it was being built. Free to use; review a skill's code before installing, same as any dependency.
+
+**Last checked:** 2026-12-04 — site and CLI both work; confirmed by using them directly in this repo.
+
+## Curated skill/plugin lists
+
+**[anthropics/skills](https://github.com/anthropics/skills)** — Anthropic's own official repository of first-party skills. The most authoritative source for what a skill is supposed to look like.
+
+**[hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** — A broad, hand-curated list covering skills, hooks, slash commands, and plugins for Claude Code. Good general starting point.
+
+**[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)** — A large curated list focused specifically on Claude Skills and Plugins.
+
+**[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** — A cross-agent list (Claude Code, Codex, Gemini CLI, Cursor), useful if you're not committed to one agent.
+
+**Last checked:** 2026-12-04 — all four repos found live via search; star counts and skill totals vary by source and change constantly, so check each repo directly rather than trusting a cached number.
+
+## What mistakes should we avoid?
+
+Installing a skill because it has a lot of installs without reading what it actually does — install counts aren't quality signals. Treating any of these lists as complete; new skills and tools show up constantly. Skipping security review on a skill just because it came from a popular list.
+
+## What's next?
+
+That's every topic in this handbook. Go back to [Product Planning](../01-product-planning/README.md) and start building, or jump straight to whichever topic matches where you are right now.

@@ -1,5 +1,8 @@
 .worktrees/
 docs/superpowers/
+.agents/
+.claude/
+skills-lock.json
 .DS_Store
 Thumbs.db
 desktop.ini
