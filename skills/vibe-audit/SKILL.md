@@ -7,6 +7,8 @@ description: Reviews a project for security, data privacy, code quality, accessi
 
 Look, don't touch. Change no code during the audit.
 
+If a deeper check is wanted, suggest one skill from [audits](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/audits.md). Don't install it without a yes.
+
 Check, citing file and line for every finding:
 - **Secrets:** keys or passwords in code, history or browser files; `.env` ignored.
 - **Access:** every private action checks who you are and whether the item is yours.

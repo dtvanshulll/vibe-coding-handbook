@@ -3,7 +3,7 @@
 *It works, so why look inside?*<br>
 *Because future you has to, and future you holds grudges.*
 
-[← Back to home](../../../README.md)
+[← Back to home](../../../README.md) · [Audits you can run](../../../resources/guides/audits.md)
 
 <details>
 <summary><h3>What is this about?</h3></summary>

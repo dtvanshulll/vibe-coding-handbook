@@ -134,6 +134,16 @@ npx skills add dtvanshulll/vibe-coding-handbook
 
 **[Want more useful stuff? Browse these collections →](categories/curated-resources/17-curated-resources/README.md)**
 
+**[Which add-on should your AI use? Find the right one →](resources/guides/which-skill.md)**
+
+**[Want a second opinion on your work? Run a check →](resources/guides/audits.md)**
+
+**[Stuck picking colors? Copy a ready set →](resources/guides/color-palettes.md)**
+
+**[Don't want to draw every button? Borrow them →](resources/guides/component-libraries.md)**
+
+**[Not sure what to test? Follow a plan →](resources/guides/test-plans.md)**
+
 </details>
 
 Each topic page tells you what's worth using and why, with real setup steps — not a list of unverified links.

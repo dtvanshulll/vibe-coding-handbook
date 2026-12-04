@@ -5,6 +5,8 @@ description: Tests what was just built, including empty and wrong input and othe
 
 # Stage 5: prove it works
 
+For a new project, build the plan from the matching type in [test plans](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/test-plans.md) and save it in `docs/testing.md`.
+
 1. Read `docs/testing.md`. Run the project's test command. Paste the real result.
 2. Try: the normal case, empty input, wrong input, very long input, double click, slow or no internet, logged out, and one user reaching another user's data. Skip what can't apply and say so.
 3. For a screen, open it and use it. If you can't, give the person exact steps and wait for what they saw.

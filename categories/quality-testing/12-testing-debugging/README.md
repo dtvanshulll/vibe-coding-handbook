@@ -3,7 +3,7 @@
 *You clicked it once and it worked.*<br>
 *Science has spoken, apparently.*
 
-[← Back to home](../../../README.md)
+[← Back to home](../../../README.md) · [Test plans by project type](../../../resources/guides/test-plans.md)
 
 <details>
 <summary><h3>What is this about?</h3></summary>

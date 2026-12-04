@@ -3,7 +3,7 @@
 *Another purple gradient. How brave.*<br>
 *Here's how to look like you made a decision.*
 
-[← Back to home](../../../README.md)
+[← Back to home](../../../README.md) · [Ready color sets](../../../resources/guides/color-palettes.md) · [Component libraries](../../../resources/guides/component-libraries.md)
 
 <details>
 <summary><h3>What is this about?</h3></summary>

@@ -3,7 +3,7 @@
 *Yes, your AI can do more than apologize.*<br>
 *It just needs the right add-ons, ideally ones you've read first.*
 
-[← Back to home](../../../README.md)
+[← Back to home](../../../README.md) · [Which skill fits my job?](../../../resources/guides/which-skill.md)
 
 <details>
 <summary><h3>What is this about?</h3></summary>

@@ -20,6 +20,8 @@ Templates are in `templates/` next to this file.
 5. Fill documents from what the person said. Mark guesses as guesses and ask about them.
 6. Make sure `.env` is listed in `.gitignore` before any secret file exists.
 
+If the project has screens, also suggest one color set and one component library, using [color sets](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/color-palettes.md) and [component libraries](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/component-libraries.md). Record the choice in `docs/stack.md`.
+
 `tasks.md` is written in the next stage.
 
 **Gate:** all the files above exist, have no empty sections, and the person agreed with requirements and stack.

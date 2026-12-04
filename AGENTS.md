@@ -32,6 +32,18 @@ Replace `<their-agent>` with yours, for example `claude-code`, `codex` or `curso
 
 If it is unclear, ask: "What are you building, and what is stuck right now?" Check their `docs/` folder, then use the stage table above and the page table below. Dropdown contents are in the raw Markdown.
 
+## When asked to suggest something
+
+Use these before your own memory. Suggest one choice and at most one alternative, say why it fits this person, and give its license and any cost you can verify.
+
+| For | Read |
+|---|---|
+| Skills | [which-skill](resources/guides/which-skill.md) |
+| Audits | [audits](resources/guides/audits.md) |
+| Colors | [color-palettes](resources/guides/color-palettes.md) |
+| Components | [component-libraries](resources/guides/component-libraries.md) |
+| Test plans | [test-plans](resources/guides/test-plans.md) |
+
 ## How to talk
 
 - Use plain words. Explain a technical word the first time.

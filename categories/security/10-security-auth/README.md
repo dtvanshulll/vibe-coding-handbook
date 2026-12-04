@@ -3,7 +3,7 @@
 *"Nobody would try that" is not protection.*<br>
 *Somebody will try that. Probably this week.*
 
-[← Back to home](../../../README.md)
+[← Back to home](../../../README.md) · [Audits you can run](../../../resources/guides/audits.md)
 
 <details>
 <summary><h3>What is this about?</h3></summary>
