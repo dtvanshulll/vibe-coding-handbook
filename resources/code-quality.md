@@ -76,7 +76,7 @@ A guide focused specifically on reviewing code for security vulnerabilities, mai
 
 **Why useful:** General code review catches readability and design problems; this is the version aimed specifically at catching security bugs during review, which a general read-through tends to miss.
 
-**When to use:** As a second pass on anything that handles user input, authentication, or sensitive data — alongside the checks in [Security & Authentication](../topics/10-security-auth/README.md).
+**When to use:** As a second pass on anything that handles user input, authentication, or sensitive data — alongside the checks in [Security & Authentication](../categories/security/10-security-auth/README.md).
 
 **Setup:** Read the project page directly; no install.
 
