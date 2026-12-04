@@ -1,6 +1,14 @@
 # Vibe Coding Handbook
 
-A plain-Markdown handbook for planning and building real software with AI coding agents. It's not a prompting cheat sheet — it covers the planning, architecture, and process work that makes agent-built software hold together.
+A plain-Markdown handbook for planning and building real software with AI coding agents like Claude Code, Codex, and Cursor.
+
+## The problem it solves
+
+Most "vibe coding" guides are prompt collections: "write a PRD," "build my website." They skip the thinking that decides whether the result holds together — what to plan before you touch code, how to structure a project, when a document is actually needed and what a good one looks like. Agents are fast at producing output; they don't know what you actually meant unless you've worked that out first. This handbook is the part most guides skip.
+
+## What it does
+
+For each stage of building software with an agent, a topic in this repo explains: what the thing is, why you need it, when to create it, what it should contain, how to prompt an agent for it, which real tools/skills/resources help, what mistakes to avoid, and what to do next. Three topics are fully written now (Product Planning, PRD & Requirements, Architecture & Folder Structures); the rest are stubbed and filled in over time.
 
 ## Topics
 
