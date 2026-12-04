@@ -20,7 +20,17 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 ## Categories
 
-**Planning & Docs** — [Product Planning](categories/planning-docs/01-product-planning/README.md) · [PRD & Requirements](categories/planning-docs/02-prd-requirements/README.md)
+<details>
+<summary><strong>Planning & Docs</strong></summary>
+
+<br>
+
+*Yes, thinking before building. Wild concept, we know.*<br>
+*Skip it and your agent will happily build the wrong app at record speed.*
+
+[Product Planning](categories/planning-docs/01-product-planning/README.md) · [PRD & Requirements](categories/planning-docs/02-prd-requirements/README.md)
+
+</details>
 
 **Architecture** — [Architecture & Folder Structures](categories/architecture/03-architecture-folder-structures/README.md)
 
