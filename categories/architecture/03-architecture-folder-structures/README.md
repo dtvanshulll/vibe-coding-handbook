@@ -138,7 +138,7 @@ Other tools, with setup and price notes: [full notes](../../../resources/archite
 4. **Build one feature from screen to saved data** before starting the next.
 5. **Say what each task may and must not change.**
 
-Ready to fill in: [task list](../../../skills/vibe-docs/templates/tasks.md) and [folder layout](../../../skills/vibe-docs/templates/design.md).
+Ready to fill in: [task list](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-docs/templates/tasks.md) and [folder layout](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-docs/templates/design.md).
 
 </details>
 

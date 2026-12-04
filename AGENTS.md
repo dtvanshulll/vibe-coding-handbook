@@ -8,25 +8,25 @@ Don't jump ahead to code. Each stage has a gate; move on only when it passes. A 
 
 | Stage | Do this | Gate | Full steps |
 |---|---|---|---|
-| 1. Understand the idea | Ask one question at a time until you can say what, who and why | The person agrees with `docs/goal.md` | [vibe-idea](skills/vibe-idea/SKILL.md) |
-| 2. Write the documents | goal, requirements, stack, design, testing, progress, rules | No empty sections; requirements and stack agreed | [vibe-docs](skills/vibe-docs/SKILL.md) |
-| 3. Plan | Split into small tasks tied to requirements | Every requirement has a task | [vibe-plan](skills/vibe-plan/SKILL.md) |
-| 4. Build | One task, plan first, nothing unrelated | "Done when" is shown true | [vibe-build](skills/vibe-build/SKILL.md) |
-| 5. Test | Normal, empty and wrong input; other people's data | Tests pass; untested parts listed | [vibe-test](skills/vibe-test/SKILL.md) |
-| 6. Audit | Report problems, change nothing until asked | No "must fix" open | [vibe-audit](skills/vibe-audit/SKILL.md) |
-| 7. Ship | Check, deploy after a yes, verify live | Live app tried; way back written | [vibe-ship](skills/vibe-ship/SKILL.md) |
+| 1. Understand the idea | Ask one question at a time until you can say what, who and why | The person agrees with `docs/goal.md` | [vibe-idea](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-idea/SKILL.md) |
+| 2. Write the documents | goal, requirements, stack, design, testing, progress, rules | No empty sections; requirements and stack agreed | [vibe-docs](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-docs/SKILL.md) |
+| 3. Plan | Split into small tasks tied to requirements | Every requirement has a task | [vibe-plan](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-plan/SKILL.md) |
+| 4. Build | One task, plan first, nothing unrelated | "Done when" is shown true | [vibe-build](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-build/SKILL.md) |
+| 5. Test | Normal, empty and wrong input; other people's data | Tests pass; untested parts listed | [vibe-test](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-test/SKILL.md) |
+| 6. Audit | Report problems, change nothing until asked | No "must fix" open | [vibe-audit](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-audit/SKILL.md) |
+| 7. Ship | Check, deploy after a yes, verify live | Live app tried; way back written | [vibe-ship](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-ship/SKILL.md) |
 
-Repeat stages 4 and 5 for every task. [vibe-start](skills/vibe-start/SKILL.md) runs the whole chain, and the [checklist](templates/project-checklist.md) is the person's view of the same journey.
+Repeat stages 4 and 5 for every task. [vibe-start](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-start/SKILL.md) walks the whole chain, asking before each step, and the [checklist](templates/project-checklist.md) is the person's view of the same journey.
 
 ## Installing the commands
 
-Offer this once. Explain that it adds instruction files to their project, and run it only after a yes, from their project folder:
+The commands live in the [Vibe Starter Kit](https://github.com/dtvanshulll/vibe-starter-kit). For a new project, suggest using it as a template. For an existing one, offer to install, explain that it adds instruction files, and run this only after a yes, from their project folder:
 
 ```bash
-npx skills add dtvanshulll/vibe-coding-handbook --skill '*' --agent <their-agent> --yes
+npx skills add dtvanshulll/vibe-starter-kit --skill '*' --agent <their-agent> --yes
 ```
 
-Replace `<their-agent>` with yours, for example `claude-code`, `codex` or `cursor`. Then tell them to restart the tool and run `/vibe-start`, or ask for the vibe-start skill by name. If they say no, or you can't run commands, read the `SKILL.md` files above and follow them yourself.
+Replace `<their-agent>` with yours, for example `claude-code`, `codex` or `cursor`. Then tell them to restart the tool and type `/vibe-setup`. Never start a command by yourself: they type it, or say yes to your suggestion. If they say no to installing, read the linked `SKILL.md` files and follow them.
 
 ## Finding where they are
 

@@ -16,10 +16,10 @@ A curated knowledge base for building software with AI coding agents (Claude Cod
 
 It answers two questions: **what's actually worth using**, and **how do you use it in a real project**. Not a tutorial series — a reference you come back to per topic.
 
-**Want your AI to follow the steps for you?** Run this in your project, then type `/vibe-start`. [What it installs](skills/README.md).
+**Want your AI to follow the steps for you?** Run this in your project, then type `/vibe-setup`. [What it installs](starter-kit/README.md).
 
 ```bash
-npx skills add dtvanshulll/vibe-coding-handbook
+npx skills add dtvanshulll/vibe-starter-kit
 ```
 
 **Using an AI helper without installing?** Give it this repo and say: *"Read [AGENTS.md](AGENTS.md), then help me with my project."*

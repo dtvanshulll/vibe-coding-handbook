@@ -99,7 +99,7 @@ Other tools, with setup and price notes: [full notes](../../../resources/testing
 
 Try the normal case, empty input, wrong input, double clicks, slow internet, a logged-out person, and someone peeking at another person's data.
 
-Ready to fill in: [testing sheet](../../../skills/vibe-docs/templates/testing.md).
+Ready to fill in: [testing sheet](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-docs/templates/testing.md).
 
 </details>
 

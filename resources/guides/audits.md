@@ -7,7 +7,7 @@
 
 | Check | Use | What you get |
 |---|---|---|
-| Everything in your project | This handbook's [vibe-audit](../../skills/vibe-audit/SKILL.md) | A first look with a written report |
+| Everything in your project | This handbook's [vibe-audit](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-audit/SKILL.md) | A first look with a written report |
 | Security, deeply | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Multi-step security review (MIT) |
 | Security, specialist tools | [trailofbits/skills](https://github.com/trailofbits/skills) | Many focused security skills (CC-BY-SA-4.0) |
 | Security on pull requests | [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) | Runs on GitHub; needs a paid Claude API key (MIT) |

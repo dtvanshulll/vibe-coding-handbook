@@ -96,4 +96,4 @@ Read docs/requirements.md. Write a test plan in docs/testing.md: for each requir
 
 </details>
 
-Basic sheet to fill in: [testing.md](../../skills/vibe-docs/templates/testing.md).
+Basic sheet to fill in: [testing.md](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-docs/templates/testing.md).

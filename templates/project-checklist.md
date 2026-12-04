@@ -6,7 +6,7 @@
 
 **How to use it:** copy this file into your project. Go in order. Tick a box only when you can show the **proof**. "Stop if" means don't move on yet.
 
-**Rather have commands?** [Install them](../skills/README.md) and run `/vibe-start`.
+**Rather have commands?** [Install them](../starter-kit/README.md) and run `/vibe-start`.
 
 **Using an AI?** Paste this:
 
@@ -98,7 +98,7 @@ Doesn't apply to your project? Write "skipped" and why, next to it.
 - [ ] **E7** Login attempts are limited. *Proof:* many wrong tries get blocked. [Help](../categories/security/10-security-auth/README.md)
 - [ ] **E8** Errors show simple messages. *Proof:* no code or file paths on screen. [Help](../categories/backend-data/08-backend/README.md)
 - [ ] **E9** It is not painfully slow. *Proof:* measured, not guessed. [Help](../categories/shipping-ops/14-performance/README.md)
-- [ ] **E10** An audit was run. *Proof:* `docs/audit.md` has no open "must fix". [Help](../skills/vibe-audit/SKILL.md)
+- [ ] **E10** An audit was run. *Proof:* `docs/audit.md` has no open "must fix". [Help](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-audit/SKILL.md)
 
 > **Stop if** anyone can see another person's data. Nothing launches until that is fixed.
 
