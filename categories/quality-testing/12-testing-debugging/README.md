@@ -69,6 +69,30 @@ Other tools, with setup and price notes: [full notes](../../../resources/testing
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Testing advice from people who have been surprised in production before.*
+
+- [Playwright best practices](https://playwright.dev/docs/best-practices): how to write browser tests that don't randomly fail.
+- [Google Testing Blog](https://testing.googleblog.com): testing lessons from Google.
+- [Google code review guide](https://google.github.io/eng-practices/): what a second look should catch.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: testing check</h3></summary>
+
+- [ ] The main thing the app does has a test
+- [ ] I tried wrong and empty input
+- [ ] I tried it as a brand new user
+- [ ] A fixed bug gets a test so it stays fixed
+- [ ] I saw the tests run, not just heard they passed
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > A test suite that mocks every real dependency is a very elaborate way of testing that mocks work.

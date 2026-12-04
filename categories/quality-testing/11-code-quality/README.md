@@ -67,6 +67,30 @@ Other tools, with setup and price notes: [full notes](../../../resources/code-qu
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Style guides: where grown companies settle arguments about commas.*
+
+- [Google Style Guides](https://google.github.io/styleguide/): how Google writes many programming languages.
+- [Google code review guide](https://google.github.io/eng-practices/): how Google checks code before accepting it.
+- [airbnb/javascript](https://github.com/airbnb/javascript) (MIT): Airbnb's JavaScript rules.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: code check</h3></summary>
+
+- [ ] I can explain what each new file does
+- [ ] Names say what things are
+- [ ] Unused code is deleted
+- [ ] The automatic code checker passes
+- [ ] I read the changes before accepting them
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > "It runs" and "it's good" are different sentences. Only one of them should get you to merge.

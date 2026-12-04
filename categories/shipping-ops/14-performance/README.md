@@ -69,6 +69,30 @@ Other tools, with setup and price notes: [full notes](../../../resources/perform
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Google measures speed. Ignoring that is a bold strategy.*
+
+- [Google web.dev: performance](https://web.dev/performance): how to make pages faster.
+- [Chrome Lighthouse](https://developer.chrome.com/docs/lighthouse/overview): the speed and quality score built into Chrome.
+- [thedaviddias/Front-End-Performance-Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) (MIT): a speed checklist for websites.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: speed check</h3></summary>
+
+- [ ] I measured before changing anything
+- [ ] Images are small and the right size
+- [ ] Big code loads only when needed
+- [ ] I tested on a slow connection
+- [ ] I measured again afterwards
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > Optimizing before measuring is just guessing with extra steps.

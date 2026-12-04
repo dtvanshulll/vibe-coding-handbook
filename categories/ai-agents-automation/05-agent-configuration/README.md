@@ -72,6 +72,29 @@ See [Example Agent Configuration](../../../examples/example-agent-config.md) for
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*The people who make these AI tools wrote down how to talk to them. Wild that we have to read it.*
+
+- [Claude Code best practices](https://code.claude.com/docs/en/best-practices): Anthropic's advice for working with its coding tool.
+- [Claude prompt writing guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview): how to ask clearly.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: rules file check</h3></summary>
+
+- [ ] It says how to start and test the project
+- [ ] It lists things the AI must never touch
+- [ ] It has no passwords or secret keys
+- [ ] It's short enough that I'd read it
+- [ ] I update it when the AI repeats a mistake
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Writing a long file full of generic advice ("write clean code") that tells the agent nothing it didn't already know — it's wallpaper, not instruction. Letting the file go stale after a refactor, so it actively misleads the agent instead of helping it.

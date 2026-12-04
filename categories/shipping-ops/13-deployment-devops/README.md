@@ -74,6 +74,34 @@ Other tools, with setup and price notes: [full notes](../../../resources/deploym
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Launch checklists exist because "what could go wrong" has a long answer.*
+
+- [Vercel production checklist](https://vercel.com/docs/production-checklist): what to check before going live on Vercel.
+- [Supabase production checklist](https://supabase.com/docs/guides/deployment/going-into-prod): what to check before real users reach your database.
+- [Google SRE launch checklist](https://sre.google/sre-book/launch-checklist/): how Google thought about launches.
+- [The Twelve-Factor App](https://12factor.net/): twelve good habits for online apps.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Production checklist: ready to go live?</h3></summary>
+
+- [ ] Secret keys are set on the server, not in the code
+- [ ] Debug mode is off
+- [ ] The site uses HTTPS
+- [ ] I have backups
+- [ ] I can go back to the previous version
+- [ ] I get told when something breaks
+- [ ] Spending limits or alerts are set
+- [ ] I tried the live site on a phone
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > **Committing a `.env` file with real secrets in it** will happen to someone reading this. Don't let it be you.

@@ -89,6 +89,30 @@ More detail on each: [full notes](../../../resources/product-planning.md).
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Smart people already wrote down how to test an idea. Reading it is cheaper than building the wrong app.*
+
+- [Y Combinator Startup Library](https://www.ycombinator.com/library): startup advice from a well-known investor.
+- [GOV.UK: the discovery phase](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works): how the UK government studies a problem before building.
+- [Atlassian Team Playbook](https://www.atlassian.com/team-playbook): exercises for thinking a project through.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: before you build</h3></summary>
+
+- [ ] I can say the problem in two sentences
+- [ ] I know who has it
+- [ ] I asked at least a few real people
+- [ ] I looked at what already exists
+- [ ] I know why someone would pick mine
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 - Picking tools first because they feel familiar.

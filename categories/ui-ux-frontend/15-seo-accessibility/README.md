@@ -71,6 +71,31 @@ Other tools, with setup and price notes: [full notes](../../../resources/seo-acc
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*The official rules, so you can stop guessing what Google and screen readers want.*
+
+- [W3C: how to meet WCAG](https://www.w3.org/WAI/WCAG22/quickref/): the web accessibility standard, searchable.
+- [The A11Y Project checklist](https://www.a11yproject.com/checklist/): an easier checklist for the same goal.
+- [Google Search Essentials](https://developers.google.com/search/docs/essentials): what Google needs to show your site.
+- [GOV.UK Design System](https://design-system.service.gov.uk): patterns built to be usable by everyone.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: access and search check</h3></summary>
+
+- [ ] Pictures that matter have text descriptions
+- [ ] I can use the whole site with a keyboard
+- [ ] Text is easy to read
+- [ ] Each page has its own title and description
+- [ ] Moving things stop for people who ask for less motion
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > A scanner reporting "0 issues" means the scanner found nothing — not that there's nothing to find. Automated tools catch maybe a third of real issues; a keyboard-only pass catches the rest.

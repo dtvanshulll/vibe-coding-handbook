@@ -69,6 +69,32 @@ Other tools, with setup and price notes: [full notes](../../../resources/fronten
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Free advice from teams whose buttons get clicked a few billion times.*
+
+- [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines): detailed rules for how web pages should behave, including animation.
+- [Google web.dev Learn](https://web.dev/learn): Google's free lessons on building websites.
+- [Google HTML/CSS style guide](https://google.github.io/styleguide/htmlcssguide.html): how Google writes page code.
+- [airbnb/javascript](https://github.com/airbnb/javascript) (MIT): Airbnb's popular rules for writing JavaScript.
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) (MIT): a big checklist for websites.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: screen check</h3></summary>
+
+- [ ] It works on a phone and a big screen
+- [ ] I can use it with only a keyboard
+- [ ] Forms say clearly what went wrong
+- [ ] There is a loading state and an error state
+- [ ] The back button does what people expect
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Letting the agent pick a new state-management approach on every feature because it's faster than checking what you already use. Building the UI before the data shape is settled, then rewriting components when the real API response doesn't match what you guessed.

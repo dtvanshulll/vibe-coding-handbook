@@ -46,6 +46,22 @@ Start with whichever group matches what you're missing right now. Check each ent
 </details>
 
 <details>
+<summary><h3>Where are the big checklists and company guides?</h3></summary>
+
+*One list to rule them all does not exist. Here are several.*
+
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) (MIT): checks for websites.
+- [thedaviddias/Front-End-Performance-Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) (MIT): checks for speed.
+- [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) (Unlicense): company design systems.
+- [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) (MIT): rules for how web pages should behave.
+- [dastergon/awesome-sre](https://github.com/dastergon/awesome-sre) (CC0-1.0): keeping systems alive.
+- [Google Style Guides](https://google.github.io/styleguide/): how Google writes code.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
 <summary><h3>What mistakes should we avoid?</h3></summary>
 
 > Install count is a popularity signal, not a safety signal. Read the skill before you run it.

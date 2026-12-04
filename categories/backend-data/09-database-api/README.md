@@ -67,6 +67,31 @@ Other tools, with setup and price notes: [full notes](../../../resources/databas
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Read these before naming a column `data2`.*
+
+- [PostgreSQL wiki: Don't Do This](https://wiki.postgresql.org/wiki/Don%27t_Do_This): common database mistakes, from the community.
+- [SQL style guide](https://www.sqlstyle.guide): how to write database queries neatly (by Simon Holywell).
+- [Supabase: Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security): how to keep each person's rows private.
+- [Google API design guide](https://docs.cloud.google.com/apis/design): how Google shapes requests and answers.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: data check</h3></summary>
+
+- [ ] Names make sense to a stranger
+- [ ] Each person can only reach their own data
+- [ ] User input is never glued into a query
+- [ ] I have a backup and have tried restoring it
+- [ ] Changes to the database are recorded
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > If your API response is just `SELECT *` wearing a trench coat, a client will eventually see a field it was never supposed to.

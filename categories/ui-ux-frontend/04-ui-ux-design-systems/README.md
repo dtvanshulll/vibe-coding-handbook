@@ -112,6 +112,66 @@ See [Example Design Tokens](../../../examples/example-design-tokens.md) for a re
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*The companies with large design teams published their homework. Go ahead and peek.*
+
+- [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines): how Apple wants apps to look and behave.
+- [Google Material Design](https://m3.material.io): Google's design rules and pieces.
+- [Microsoft Fluent](https://fluent2.microsoft.design): Microsoft's design system.
+- [IBM Carbon](https://carbondesignsystem.com): IBM's design system.
+- [Atlassian Design](https://atlassian.design): the design rules from the makers of Jira.
+- [GitHub Primer](https://primer.style): GitHub's design system.
+- [GOV.UK Design System](https://design-system.service.gov.uk): very clear patterns for forms and pages.
+- [alexpate/awesome-design-systems](https://github.com/alexpate/awesome-design-systems) (Unlicense): a long list of other companies' design systems.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Animation check: does it move nicely?</h3></summary>
+
+*Not everything needs to bounce. Really.*
+
+- [ ] The movement helps people understand something
+- [ ] It is quick, so nobody waits for it
+- [ ] Things ease in and out instead of jerking
+- [ ] Clicking or typing can interrupt it
+- [ ] It moves position, size or see-through level, which browsers handle smoothly
+- [ ] It calms down when a person asks their device for less motion
+- [ ] It still feels fine the hundredth time
+
+**Guides**
+
+- [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines): has a section on animation.
+- [Apple: motion](https://developer.apple.com/design/human-interface-guidelines/motion): when and how Apple uses movement.
+- [Material Design: motion](https://m3.material.io/styles/motion/overview): Google's movement rules.
+- [IBM Carbon: motion](https://carbondesignsystem.com/elements/motion/overview/): IBM's movement rules.
+- [web.dev: fast animations](https://web.dev/articles/animations-guide): how to keep movement smooth.
+- [MDN: reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion): how to respect people who want less movement.
+
+**Free repos**
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT): add-ons that help your AI build and review animations.
+- [motiondivision/motion](https://github.com/motiondivision/motion) (MIT): a popular animation tool for websites.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: design check</h3></summary>
+
+- [ ] Colors come from one short list
+- [ ] Text is easy to read on its background
+- [ ] Buttons that do the same thing look the same
+- [ ] It works on a phone
+- [ ] Empty, loading and error screens are designed too
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Writing a 50-section design system before you've built anything, then ignoring it once real screens force compromises. Letting every new component invent its own spacing value because writing it down felt like overhead. Treating the design system as decoration instead of as the thing that keeps an agent from re-inventing a button every time you ask for one.

@@ -69,6 +69,30 @@ Other tools, with setup and price notes: [full notes](../../../resources/launch-
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Advice from people whose phones ring at 3 a.m.*
+
+- [Google SRE books](https://sre.google/books/): how Google keeps services running.
+- [PagerDuty incident response guide](https://response.pagerduty.com): what to do when things break.
+- [dastergon/awesome-sre](https://github.com/dastergon/awesome-sre) (CC0-1.0): a big list about keeping systems alive.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: after-launch check</h3></summary>
+
+- [ ] I get told when the site is down
+- [ ] I can see error reports
+- [ ] I know how to undo a bad update
+- [ ] Users have a way to contact me
+- [ ] I update add-on packages regularly
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > Launching with no error monitoring means your bug tracker is Twitter.

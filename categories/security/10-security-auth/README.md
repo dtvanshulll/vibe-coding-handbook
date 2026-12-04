@@ -69,6 +69,31 @@ Other tools, with setup and price notes: [full notes](../../../resources/securit
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*The people who study break-ins wrote lists. Use them.*
+
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org): short safety guides by topic.
+- [OWASP/ASVS](https://github.com/OWASP/ASVS) (CC-BY-SA-4.0): a detailed standard for checking an app's security.
+- [shieldfy/API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) (MIT): a checklist for the way apps share data.
+- [MDN: web security](https://developer.mozilla.org/en-US/docs/Web/Security): Mozilla's guide to keeping websites safe.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: security check</h3></summary>
+
+- [ ] Passwords are stored with bcrypt, Argon2 or scrypt
+- [ ] Every request checks who you are and whether the item is yours
+- [ ] Secret keys are not in the code or the browser
+- [ ] Login and password reset attempts are limited
+- [ ] Add-on packages are checked for known problems
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 | | Answers | Fails silently when |

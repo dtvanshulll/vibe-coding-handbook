@@ -107,6 +107,31 @@ An **MCP server** is a plug that lets your AI use something outside the chat, li
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Official instructions, for those rare moments when you read instructions.*
+
+- [Model Context Protocol docs](https://modelcontextprotocol.io): what MCP is and how it works.
+- [Claude Code hooks](https://code.claude.com/docs/en/hooks): how to run something automatically.
+- [Claude Code subagents](https://code.claude.com/docs/en/sub-agents): how to hand side jobs to helper AIs.
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (check license): Vercel's own collection of skills.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: before installing an add-on</h3></summary>
+
+- [ ] I know who made it
+- [ ] I read its instructions and scripts
+- [ ] I know what it can read and change
+- [ ] I need it now, not someday
+- [ ] I know how to remove it
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > **Installing a skill without reading what it actually does.** Skills run with full agent permissions — a bad one can do real damage, not just give bad advice.

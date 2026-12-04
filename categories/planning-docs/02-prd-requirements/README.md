@@ -67,6 +67,30 @@ Other tools, with setup and price notes: [full notes](../../../resources/prd-req
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Borrow their questions. Your own list is currently "make it good".*
+
+- [GOV.UK: learning about users](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs): how to find out what people need.
+- [Atlassian: requirements guide](https://www.atlassian.com/agile/product-management/requirements): what to put in a requirements page.
+- [github/spec-kit](https://github.com/github/spec-kit) (MIT): GitHub's tool for writing a plan the AI can follow.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: before you hand it to the ai</h3></summary>
+
+- [ ] It says who the app is for
+- [ ] It lists what the first version must do
+- [ ] It lists what it will not do
+- [ ] It says how I know it is finished
+- [ ] A friend can read it and understand it
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Writing requirements as solutions ("add a settings toggle for X") instead of needs ("users need to turn off X"). Padding the doc with sections nobody will reread, until it's long enough that nobody rereads it — *congratulations, you've reinvented the enterprise spec nobody opens.* Skipping the success metric because it's hard to pin down a number — that's exactly when you need one most. Writing a PRD once and never touching it again when the idea shifts underneath it.

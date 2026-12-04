@@ -103,6 +103,31 @@ Other tools, with setup and price notes: [full notes](../../../resources/archite
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*The cloud giants have opinions about structure. Some of them are even free of sales pitches.*
+
+- [Microsoft Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/): common ways to arrange an app.
+- [AWS Well-Architected](https://aws.amazon.com/architecture/well-architected/): Amazon's questions for checking a design.
+- [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework): Google's version of the same idea.
+- [architecture-decision-record/architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) (check license): examples of writing down why you chose something.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: structure check</h3></summary>
+
+- [ ] I can say where a new file goes
+- [ ] Each folder has one clear job
+- [ ] Big choices are written down with the reason
+- [ ] The AI has been told the layout
+- [ ] I didn't build for a million users I don't have
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Picking a pattern because it sounds impressive (microservices for a project with one user) instead of because it fits the team and the problem. Mixing two patterns halfway through without deciding to — half the codebase in layers, half in features, with no rule for which new code goes where. Over-abstracting a small project with interfaces and dependency injection it will never need. Letting the agent invent a new top-level folder every time it's unsure where something goes, instead of asking it to follow the existing structure.

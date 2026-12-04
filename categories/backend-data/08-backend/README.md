@@ -66,6 +66,31 @@ Other tools, with setup and price notes: [full notes](../../../resources/backend
 </details>
 
 <details>
+<summary><h3>What do the big companies say?</h3></summary>
+
+*Big companies argued about this for years so you can skip the meeting.*
+
+- [microsoft/api-guidelines](https://github.com/microsoft/api-guidelines) (check license): Microsoft's rules for how apps talk to each other.
+- [Google API design guide](https://docs.cloud.google.com/apis/design): Google's version.
+- [Zalando API guidelines](https://opensource.zalando.com/restful-api-guidelines/): a large online shop's detailed rules.
+- [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) (CC-BY-SA-4.0): a long list of good habits for Node.js servers.
+
+*Links checked to load, and GitHub repos and licenses checked, on 2026-12-04. Company rules are written for their products, so take what fits.*
+
+</details>
+
+<details>
+<summary><h3>Quick checklist: server check</h3></summary>
+
+- [ ] Everything people send is checked on the server
+- [ ] Private pages require login
+- [ ] Errors show a simple message, with details only in logs
+- [ ] Passwords and keys are not in the code
+- [ ] Login attempts are limited
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Putting business logic directly in route handlers because it's faster to write that way — it is, right up until the second route needs the same logic and you copy-paste it instead of extracting it.
