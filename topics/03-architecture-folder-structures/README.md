@@ -1,0 +1,69 @@
+# Architecture & Folder Structures
+
+## What is it?
+
+How you organize code into folders and layers, and which rules govern what's allowed to depend on what. The architecture is the rules; the folder structure is just where the proof of those rules lives on disk.
+
+## Why do we need it?
+
+An agent generating code has to put new files somewhere. Without a structure, it guesses, and every guess is a little different — a service here, a duplicate helper there. A clear structure gives the agent (and you) a consistent answer to "where does this go," so the codebase stays navigable as it grows instead of turning into one folder with forty files in it.
+
+## When do we create it?
+
+Right after the PRD, before the first line of real feature code. Revisit it when a module keeps fighting the structure — that's usually a sign the structure no longer matches how the project actually grew, not a sign you chose wrong at the start.
+
+## What should it contain?
+
+A chosen pattern (Layered, Clean Architecture, Feature-Based, Domain-Driven Design, MVC, MVVM, Modular Monolith, Microservices, or Monolithic) and a folder tree that reflects it. Two examples inline below; the rest, plus stack-specific trees for React/Next.js, Node.js, and Python, are in [`../../examples/example-folder-trees.md`](../../examples/example-folder-trees.md).
+
+**Feature-Based** (good fit for products with many independent features worked on in parallel):
+
+```
+src/
+├── users/
+│   ├── users.controller.js
+│   ├── users.service.js
+│   └── users.repository.js
+├── orders/
+│   ├── orders.controller.js
+│   ├── orders.service.js
+│   └── orders.repository.js
+└── shared/
+```
+
+**Clean Architecture** (good fit when infrastructure — database, framework, API — is expected to change without touching business rules):
+
+```
+src/
+├── domain/             # entities, business rules — no framework code
+├── application/        # use cases
+├── infrastructure/     # DB, external APIs, framework code
+└── interfaces/         # controllers, CLI, web handlers
+```
+
+No pattern here is the default choice. Which one fits depends on team size, how many features ship in parallel, how long the project needs to live, and whether the framework you're using already has an opinion (Rails and Laravel expect MVC; fighting that costs more than it saves).
+
+## How can AI help?
+
+Have the agent propose a structure from your requirements, then check its reasoning against your actual constraints — team size, expected lifespan, how many features will be built at once.
+
+- "Given this PRD: [paste it], suggest a folder structure. Tell me which pattern it's based on and why, not just the tree."
+- "I have one developer and expect to add 3-4 features over the next few months. Is Feature-Based overkill here, or does Layered actually fit better?"
+- "Here's my current folder structure: [paste it]. Where does it violate its own pattern — anything reaching across layers it shouldn't?"
+- "I'm building on Laravel. What does idiomatic Laravel structure look like, and where would custom business logic actually live without fighting the framework?"
+
+## Which tools/skills/resources help?
+
+See `resources/architecture-folder-structures.md` for the current list — references on the major patterns and starter templates for common stacks. Check that file for setup and cost details before using any of them.
+
+## What mistakes should we avoid?
+
+Picking a pattern because it sounds impressive (microservices for a project with one user) instead of because it fits the team and the problem. Mixing two patterns halfway through without deciding to — half the codebase in layers, half in features, with no rule for which new code goes where. Over-abstracting a small project with interfaces and dependency injection it will never need. Letting the agent invent a new top-level folder every time it's unsure where something goes, instead of asking it to follow the existing structure.
+
+## Recommended approach
+
+Match the pattern to the project, not the other way around. A single-user tool or a prototype: keep it simple, Layered or even one flat `src/` folder is fine. A product with several features and more than one contributor: Feature-Based scales better because features can be worked on, reviewed, and deleted independently. A long-lived system where the database or framework might change: Clean Architecture's inward-pointing dependencies pay for themselves later, at the cost of more boilerplate now. Whatever you pick, write the one-paragraph rule down ("domain code never imports from infrastructure") so the agent has something explicit to follow, not just a tree to copy.
+
+## What's next?
+
+Once the structure is decided, move to UI/UX design systems — the visual and interaction conventions that sit on top of whatever architecture you've chosen.
