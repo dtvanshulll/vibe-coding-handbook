@@ -30,8 +30,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 </details>
 
----
-
 <details>
 <summary><h3>Architecture</h3></summary>
 
@@ -41,8 +39,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 [Architecture & Folder Structures](categories/architecture/03-architecture-folder-structures/README.md)
 
 </details>
-
----
 
 <details>
 <summary><h3>AI Agents & Automation</h3></summary>
@@ -54,8 +50,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 </details>
 
----
-
 <details>
 <summary><h3>UI/UX & Frontend</h3></summary>
 
@@ -65,8 +59,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 [Design Systems](categories/ui-ux-frontend/04-ui-ux-design-systems/README.md) · [Frontend Development](categories/ui-ux-frontend/07-frontend/README.md) · [SEO & Accessibility](categories/ui-ux-frontend/15-seo-accessibility/README.md)
 
 </details>
-
----
 
 <details>
 <summary><h3>Backend & Data</h3></summary>
@@ -78,8 +70,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 </details>
 
----
-
 <details>
 <summary><h3>Security</h3></summary>
 
@@ -89,8 +79,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 [Security & Authentication](categories/security/10-security-auth/README.md)
 
 </details>
-
----
 
 <details>
 <summary><h3>Quality & Testing</h3></summary>
@@ -102,8 +90,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 </details>
 
----
-
 <details>
 <summary><h3>Shipping & Ops</h3></summary>
 
@@ -114,8 +100,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 </details>
 
----
-
 <details>
 <summary><h3>Resources</h3></summary>
 
@@ -125,8 +109,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 [Curated GitHub Repos & Resources](categories/curated-resources/17-curated-resources/README.md)
 
 </details>
-
----
 
 Each topic page tells you what's worth using and why, with real setup steps — not a list of unverified links.
 
