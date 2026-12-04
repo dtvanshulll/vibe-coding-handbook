@@ -1,45 +1,101 @@
-# Product Planning
+# Check your idea before you build it
 
-## Do I really need to plan before I start prompting?
+*Do I really need to plan before I start prompting?*<br>
+*Yes. Unless your strategy is "vibe it into existence and see what happens."*
 
-Yes. *Unless your development strategy is "vibe it into existence and see what happens."*
+[← Back to home](../../../README.md)
 
-Product planning is the thinking you do before you open an editor or ask an agent to build anything. It means naming the problem, checking who else has solved it, and deciding how much you need to write down before coding starts.
+<details>
+<summary><h3>What is this about?</h3></summary>
 
-## Why do we need it?
+The thinking you do before you open an editor or ask an AI to build anything:
 
-An agent will happily build the wrong thing, *fast* — confidently, too. Planning first catches a bad idea or a redundant one before you've burned a day of agent sessions on it. It also gives the agent something concrete to work from instead of guessing at your intent.
+- What problem are you solving?
+- Who else has already solved it?
+- How much do you need to write down before building?
 
-> **The catch:** an agent can't tell the difference between "a great idea" and "a confidently-worded bad idea." That part's still on you.
+</details>
 
-## When do we create it?
+<details>
+<summary><h3>Why bother?</h3></summary>
 
-At the very start, before you pick a framework, a database, or even a project name. Redo it any time the idea changes shape enough that your original problem statement no longer fits.
+An AI will happily build the wrong thing, *fast* and with confidence. Planning catches a bad or already-done idea before you burn a day on it. It also gives the AI something real to work from instead of guessing what you meant.
 
-## What should it contain?
+> **The catch:** an AI can't tell a great idea from a confidently worded bad one. That part is still on you.
 
-A one- or two-sentence problem statement, a short list of who has this problem, and a quick look at 2-4 existing products or tools that already address it. Note how your idea is different, or admit it isn't yet. If the project is small and just for you, this can live in your head or a scratch file — write a PRD only once the problem and audience are clear enough to be worth pinning down.
+</details>
 
-## How can AI help?
+<details>
+<summary><h3>When should I do it?</h3></summary>
 
-Use the agent to do the boring research legwork, then push back on the results yourself — don't take its first answer as settled.
+At the very start, before you pick tools or even a name. Do it again whenever the idea changes so much that your first description no longer fits.
 
-- "List 3 products that already solve [problem]. For each, one sentence on what they do and one sentence on why someone would still want something different. Write it like you're explaining it to a friend, not a market report."
-- "I want to build [idea] for [who]. Ask me 5 questions that would make you doubt this is worth building, one at a time."
-- "Here's my one-paragraph pitch: [paste it]. Rewrite it in plain language, cut anything that sounds like marketing copy, and tell me what's still vague."
+</details>
 
-## Which tools/skills/resources help?
+<details>
+<summary><h3>What do I need to write down?</h3></summary>
 
-See [`resources/product-planning.md`](../../../resources/product-planning.md) for the current list — a lean canvas tool for sketching the business side, a customer-interview method, and a competitor-research method. Check that file for setup and cost details before using any of them.
+- The problem, in one or two sentences.
+- Who has this problem.
+- A quick look at 2-4 products that already tackle it.
+- How your idea is different, or an honest "it isn't yet."
 
-## What mistakes should we avoid?
+Small project just for you? Keep it in your head or a scratch file. Write a proper [requirements page](../02-prd-requirements/README.md) only once the problem and the audience are clear.
 
-Skipping straight to tech choices because a stack feels familiar. Researching competitors for a week when a day would do. Writing a full PRD for a weekend project that doesn't need one. Treating your own assumptions about users as facts you already checked — *they aren't, until someone besides you says so.*
+</details>
 
-## Recommended approach
+<details>
+<summary><h3>Can the AI help me?</h3></summary>
 
-Write the problem statement first, by hand, in one or two sentences. Then spend no more than an hour having the agent help you find and summarize 2-4 competing products. If the problem and audience still feel solid after that, decide whether this needs a PRD (most things with more than one future user do) or you can go straight to an architecture sketch (see [Architecture & Folder Structures](../../architecture/03-architecture-folder-structures/README.md)) for something you're the only user of.
+Yes, with the boring research. Argue with the answers; don't accept the first one. Copy any of these:
 
-## What's next?
+```text
+List 3 products that already solve [problem]. For each, one sentence on what they do and one sentence on why someone would still want something different. Write it like you're explaining it to a friend, not a market report.
+```
 
-If the project needs a written spec, write a [PRD](../02-prd-requirements/README.md) — plain language, one page, covering the problem, who it's for, and what "done" looks like. From there, move on to [architecture](../../architecture/03-architecture-folder-structures/README.md): how the code will actually be organized.
+```text
+I want to build [idea] for [who]. Ask me 5 questions that would make you doubt this is worth building, one at a time.
+```
+
+```text
+Here's my one-paragraph pitch: [paste it]. Rewrite it in plain language, cut anything that sounds like marketing copy, and tell me what's still vague.
+```
+
+</details>
+
+<details>
+<summary><h3>What can help me do this?</h3></summary>
+
+| I want to... | Use this | Price |
+|---|---|---|
+| Sum up my idea on one page | [Lean Canvas](https://leanstack.com) | Method is free; check tool pricing |
+| Fill in that page online | [Canvanizer](https://canvanizer.com/new/lean-canvas) | Free plan, paid extras |
+| Ask people questions that get honest answers | [The Mom Test](https://www.momtestbook.com) (a book) | Paid |
+| Compare my idea with similar apps | [Nielsen Norman Group article](https://www.nngroup.com/articles/competitive-usability-evaluations/) | Free to read |
+
+More detail on each: [full notes](../../../resources/product-planning.md).
+
+</details>
+
+<details>
+<summary><h3>What usually goes wrong?</h3></summary>
+
+- Picking tools first because they feel familiar.
+- Studying competitors for a week when a day would do.
+- Writing a long requirements document for a weekend project.
+- Treating your guesses about users as facts. *They aren't, until someone besides you says so.*
+
+</details>
+
+<details>
+<summary><h3>So what should I actually do?</h3></summary>
+
+1. Write the problem yourself, in one or two sentences.
+2. Spend no more than an hour having the AI find and sum up 2-4 similar products.
+3. Still convinced? If more than one person will use it, write the requirements. If it's only for you, go straight to [organizing your project](../../architecture/03-architecture-folder-structures/README.md).
+
+</details>
+
+---
+
+**Next:** [AI keeps building the wrong thing? Explain it better →](../02-prd-requirements/README.md)
