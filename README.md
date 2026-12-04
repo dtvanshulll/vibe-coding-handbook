@@ -1,8 +1,6 @@
 <div align="center">
 
-# Vibe Coding Handbook
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Build+smarter.+Ship+better.;What's+actually+worth+using%2C+and+why." alt="Build smarter. Ship better. — what's actually worth using, and why." />
+<img src="assets/banner.svg" width="100%" alt="Vibe Coding Handbook. Build smarter. Ship better. Skills, architecture, tools and workflows for building software with AI coding agents." />
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-38BDF8)](LICENSE)
 ![Topics](https://img.shields.io/badge/topics-17-38BDF8)
@@ -23,8 +21,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 <details>
 <summary><h3>Planning & Docs</h3></summary>
 
----
-
 *Yes, thinking before building. Wild concept, we know.*<br>
 *Skip it and your agent will happily build the wrong app at record speed.*
 
@@ -34,8 +30,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 <details>
 <summary><h3>Architecture</h3></summary>
-
----
 
 *Putting every file in `src/` is a choice. Not a good one.*<br>
 *Pick a shape now, or your agent will invent five of them.*
@@ -47,8 +41,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 <details>
 <summary><h3>AI Agents & Automation</h3></summary>
 
----
-
 *Your agent has no memory of the last 40 times you explained this.*<br>
 *Write it down once, then hand it some actual tools.*
 
@@ -58,8 +50,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 <details>
 <summary><h3>UI/UX & Frontend</h3></summary>
-
----
 
 *Left alone, an agent will give you a purple gradient and call it design.*<br>
 *Give it rules, and remind it that screen readers exist.*
@@ -71,8 +61,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 <details>
 <summary><h3>Backend & Data</h3></summary>
 
----
-
 *Works great with one user, who is you, on your laptop.*<br>
 *Plan the schema and the API before real people show up.*
 
@@ -82,8 +70,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 <details>
 <summary><h3>Security</h3></summary>
-
----
 
 *"It ran without errors" proves nothing here.*<br>
 *A broken permission check looks exactly like a working one, until it doesn't.*
@@ -95,8 +81,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 <details>
 <summary><h3>Quality & Testing</h3></summary>
 
----
-
 *"Looks right to me" is not a test suite.*<br>
 *Read what the agent wrote, then make it prove it works.*
 
@@ -107,8 +91,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 <details>
 <summary><h3>Shipping & Ops</h3></summary>
 
----
-
 *"Runs on my machine" is not a deployment strategy.*<br>
 *Get it live, keep it fast, and hear about outages before Twitter does.*
 
@@ -118,8 +100,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 <details>
 <summary><h3>Resources</h3></summary>
-
----
 
 *More links, because you clearly didn't have enough tabs open.*<br>
 *At least someone checked these ones.*
