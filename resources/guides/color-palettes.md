@@ -5,6 +5,8 @@
 
 [← Back to home](../../README.md) · [All pickers](README.md)
 
+**Want hundreds instead of five?** The starter kit has [color collections](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-design/color-collection.md), [design files](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-design/collections.md), [font collections](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-design/font-collection.md) and [Google's DESIGN.md format](https://github.com/dtvanshulll/vibe-starter-kit/blob/main/.claude/skills/vibe-design/structure.md).
+
 Each set was made for this handbook. The contrast numbers are calculated from the color codes; 4.5:1 is the usual minimum for normal text.
 
 <details>
