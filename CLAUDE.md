@@ -2,6 +2,8 @@
 
 These apply to any work on this repository, by Claude Code or anyone else.
 
+When someone wants help building their own project with this handbook, follow [`AGENTS.md`](AGENTS.md).
+
 ## What this project is
 
 A curated collection of skills, tools, GitHub repos, development guidelines, architecture patterns, and practical knowledge for building software with AI coding agents. It answers: what's worth using, why, how it actually works, when to use it, how to install/configure it, and how to integrate it into an AI coding workflow.

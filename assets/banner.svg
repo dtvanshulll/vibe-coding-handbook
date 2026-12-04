@@ -1,53 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Vibe Coding Handbook. Build smarter. Ship better.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Vibe Coding Handbook. A checklist for you and your AI. The request build me an app is crossed out and replaced with which app, and for who?">
 <style>
-.sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
-.mono,.word,.symbol{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
-.mono{font-size:17px}
-.type{transform-box:fill-box;transform-origin:right;transform:scaleX(0)}
-.word{font-size:21px;fill:#5EEAD4;opacity:0;animation:word 12s ease-in-out infinite}
-@keyframes word{0%{opacity:0;transform:translateY(12px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-12px)}}
-.symbol{font-size:22px;fill:#38BDF8;opacity:.35;animation:float 7s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-.glowA{animation:driftA 14s ease-in-out infinite}
-.glowB{animation:driftB 18s ease-in-out infinite}
-@keyframes driftA{50%{transform:translate(220px,60px)}}
-@keyframes driftB{50%{transform:translate(-260px,-50px)}}
-.grid{animation:slide 6s linear infinite}
-@keyframes slide{to{transform:translate(40px,40px)}}
-.beam{animation:beam 6s linear infinite}
-@keyframes beam{from{transform:translateX(-320px)}to{transform:translateX(1200px)}}
-.cursor{animation:blink 1.1s steps(1,end) infinite}
-@keyframes blink{50%{opacity:0}}
-@keyframes t0{0%,5.00%{transform:scaleX(1)}13.33%,93%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}.t0{animation:t0 12s steps(25,end) infinite}@keyframes t1{0%,18.33%{transform:scaleX(1)}24.17%,93%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}.t1{animation:t1 12s steps(26,end) infinite}@keyframes t2{0%,30.00%{transform:scaleX(1)}37.50%,93%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}.t2{animation:t2 12s steps(28,end) infinite}@keyframes t3{0%,43.33%{transform:scaleX(1)}51.67%,93%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}.t3{animation:t3 12s steps(25,end) infinite}@keyframes t4{0%,58.33%{transform:scaleX(1)}65.83%,93%{transform:scaleX(0)}96%,100%{transform:scaleX(1)}}.t4{animation:t4 12s steps(31,end) infinite}.w0{animation-delay:0s}.w1{animation-delay:3s}.w2{animation-delay:6s}.w3{animation-delay:9s}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.w0{opacity:1}}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.mono{font-family:'Courier New',Courier,monospace;font-size:20px}
+.hand{font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive;font-size:22px;fill:#B8321C}
+.ink{fill:#1D1B17}
+.soft{fill:#5C574D}
+.pen{fill:none;stroke:#B8321C;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1}
+.draw{animation:draw .45s ease-out both}
+.write{animation:write .4s ease-out both}
+@keyframes draw{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes write{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.d1{animation-delay:.8s}.d2{animation-delay:1.4s}.d3{animation-delay:2.2s}.d4{animation-delay:2.7s}.d5{animation-delay:3.2s}.d6{animation-delay:3.7s}.d7{animation-delay:4.4s}
+@media (prefers-reduced-motion:reduce){.draw,.write{animation:none}}
 </style>
-<defs>
-<clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
-<radialGradient id="cyan"><stop offset="0" stop-color="#38BDF8" stop-opacity=".38"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
-<radialGradient id="teal"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".28"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="1"/></pattern>
-<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="420" y2="0" spreadMethod="repeat">
-<stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#A7F3D0"/><stop offset="1" stop-color="#38BDF8"/>
-<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="420 0" dur="5s" repeatCount="indefinite"/>
-</linearGradient>
-<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset=".5" stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
-</defs>
-<g clip-path="url(#frame)">
-<rect width="1200" height="360" fill="#0B0F19"/>
-<rect class="grid" x="-40" y="-40" width="1280" height="440" fill="url(#dots)"/>
-<circle class="glowA" cx="180" cy="60" r="320" fill="url(#cyan)"/>
-<circle class="glowB" cx="1040" cy="330" r="340" fill="url(#teal)"/>
-<text x="620" y="70" class="symbol" style="animation-delay:-0.0s">{ }</text><text x="648" y="318" class="symbol" style="animation-delay:-2.8s">&lt;/&gt;</text><text x="1150" y="52" class="symbol" style="animation-delay:-1.4s">=&gt;</text><text x="545" y="205" class="symbol" style="animation-delay:-4.199999999999999s">[ ]</text><text x="1128" y="338" class="symbol" style="animation-delay:-5.6s">#!</text>
-<text x="64" y="82" class="sans" font-size="15" font-weight="600" letter-spacing="4" fill="#8B93A7">OPEN SOURCE KNOWLEDGE BASE</text>
-<text x="60" y="150" class="sans" font-size="62" font-weight="800" fill="#F8FAFC">Vibe Coding</text>
-<text x="60" y="214" class="sans" font-size="62" font-weight="800" fill="url(#shine)">Handbook</text>
-<text x="64" y="268" class="word w0">skills that do something</text><text x="64" y="268" class="word w1">architecture you can defend</text><text x="64" y="268" class="word w2">tools someone actually checked</text><text x="64" y="268" class="word w3">workflows that survive Monday</text>
-<text x="64" y="316" class="sans" font-size="18" fill="#CBD5E1">Build smarter. Ship better.</text>
-<rect x="680" y="64" width="456" height="244" rx="14" fill="#111827" stroke="#334155"/>
-<circle cx="706" cy="90" r="6" fill="#F87171"/><circle cx="728" cy="90" r="6" fill="#FBBF24"/><circle cx="750" cy="90" r="6" fill="#4ADE80"/>
-<path d="M680 110H1136" stroke="#334155"/>
-<text x="710" y="138" class="mono" fill="#E7EAF0" textLength="240" lengthAdjust="spacingAndGlyphs">$ agent &quot;build me an app&quot;</text><rect class="type t0" x="710" y="120" width="246" height="26" fill="#111827"/><text x="710" y="170" class="mono" fill="#FBBF24" textLength="250" lengthAdjust="spacingAndGlyphs">? which app. for whom. why</text><rect class="type t1" x="710" y="152" width="256" height="26" fill="#111827"/><text x="710" y="202" class="mono" fill="#E7EAF0" textLength="269" lengthAdjust="spacingAndGlyphs">$ cat PRD.md ARCHITECTURE.md</text><rect class="type t2" x="710" y="184" width="275" height="26" fill="#111827"/><text x="710" y="234" class="mono" fill="#E7EAF0" textLength="240" lengthAdjust="spacingAndGlyphs">$ npx skills find testing</text><rect class="type t3" x="710" y="216" width="246" height="26" fill="#111827"/><text x="710" y="266" class="mono" fill="#4ADE80" textLength="298" lengthAdjust="spacingAndGlyphs">ok now we are getting somewhere</text><rect class="type t4" x="710" y="248" width="304" height="26" fill="#111827"/>
-<rect class="cursor" x="710" y="283" width="10" height="18" fill="#38BDF8"/>
-<rect class="beam" x="0" y="357" width="320" height="3" fill="url(#line)"/>
+<rect width="1200" height="360" rx="12" fill="#F2EEE4"/>
+
+<text class="serif ink" x="64" y="132" font-size="76">Vibe Coding</text>
+<text class="serif ink" x="64" y="216" font-size="76">Handbook</text>
+<path class="pen draw d7" pathLength="1" stroke-width="5" d="M68 237C160 229 280 232 418 227"/>
+<text class="serif soft" x="66" y="284" font-size="23">For you and your AI, before it builds the wrong app.</text>
+
+<rect x="684" y="32" width="468" height="296" rx="4" fill="#FFFDF8" stroke="#1D1B17" stroke-opacity=".14"/>
+<text class="mono ink" x="720" y="82">&gt; build me an app</text>
+<path class="pen draw d1" pathLength="1" stroke-width="3" d="M738 77C800 72 860 79 938 73"/>
+<text class="hand write d2" x="740" y="122">which app? and for who?</text>
+<path d="M720 144H1116" stroke="#1D1B17" stroke-opacity=".14"/>
+
+<g fill="none" stroke="#1D1B17" stroke-width="1.5">
+<rect x="720" y="166" width="18" height="18" rx="3"/>
+<rect x="720" y="204" width="18" height="18" rx="3"/>
+<rect x="720" y="242" width="18" height="18" rx="3"/>
+<rect x="720" y="280" width="18" height="18" rx="3"/>
 </g>
+<g class="mono ink">
+<text x="756" y="182">write down the goal</text>
+<text x="756" y="220">split it into small tasks</text>
+<text x="756" y="258">test it yourself</text>
+<text x="756" y="296">then ship it</text>
+</g>
+<path class="pen draw d3" pathLength="1" stroke-width="3.5" d="M722 174l7 8 15-21"/>
+<path class="pen draw d4" pathLength="1" stroke-width="3.5" d="M722 212l7 8 15-21"/>
+<path class="pen draw d5" pathLength="1" stroke-width="3.5" d="M722 250l7 8 15-21"/>
+<text class="hand write d6" x="918" y="297">not yet.</text>
 </svg>

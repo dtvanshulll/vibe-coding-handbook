@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Vibe Coding Handbook. Build smarter. Ship better. Skills, architecture, tools and workflows for building software with AI coding agents." />
+<img src="assets/banner.svg" width="100%" alt="Vibe Coding Handbook. For you and your AI, before it builds the wrong app." />
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-38BDF8)](LICENSE)
 ![Topics](https://img.shields.io/badge/topics-17-38BDF8)
@@ -15,6 +15,8 @@
 A curated knowledge base for building software with AI coding agents (Claude Code, Codex, Cursor) — not another "10 ChatGPT prompts that will change your life" list.
 
 It answers two questions: **what's actually worth using**, and **how do you use it in a real project**. Not a tutorial series — a reference you come back to per topic.
+
+**Using an AI helper?** Give it this repo and say: *"Read [AGENTS.md](AGENTS.md), then help me with my project."*
 
 ## Categories
 
