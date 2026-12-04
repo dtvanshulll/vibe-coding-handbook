@@ -93,6 +93,17 @@ Other tools, with setup and price notes: [full notes](../../../resources/testing
 </details>
 
 <details>
+<summary><h3>What should I test, in plain words?</h3></summary>
+
+*If your only test is "I clicked it once", we need to talk.*
+
+Try the normal case, empty input, wrong input, double clicks, slow internet, a logged-out person, and someone peeking at another person's data.
+
+Ready to fill in: [testing sheet](../../../templates/project-docs/testing.md).
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 > A test suite that mocks every real dependency is a very elaborate way of testing that mocks work.

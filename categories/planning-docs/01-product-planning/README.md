@@ -3,7 +3,7 @@
 *Do I really need to plan before I start prompting?*<br>
 *Yes. Unless your strategy is "vibe it into existence and see what happens."*
 
-[← Back to home](../../../README.md)
+[← Back to home](../../../README.md) · [Checklist from idea to launch](../../../templates/project-checklist.md) · [Project documents](../../../templates/project-docs/README.md)
 
 <details>
 <summary><h3>What is this about?</h3></summary>

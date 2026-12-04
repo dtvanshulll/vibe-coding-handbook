@@ -24,9 +24,13 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *Yes, thinking before building. Wild concept, we know.*<br>
 *Skip it and your agent will happily build the wrong app at record speed.*
 
+**[Don't know where to start? Follow one checklist →](templates/project-checklist.md)**
+
 **[Not sure your idea is worth building? Check first →](categories/planning-docs/01-product-planning/README.md)**
 
 **[AI keeps building the wrong thing? Explain it better →](categories/planning-docs/02-prd-requirements/README.md)**
+
+**[Want your AI to remember the plan? Copy these project files →](templates/project-docs/README.md)**
 
 </details>
 

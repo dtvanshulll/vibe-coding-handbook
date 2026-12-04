@@ -203,6 +203,49 @@ Want your AI to help with this? See the [design skills list](../../ai-agents-aut
 </details>
 
 <details>
+<summary><h3>Micro animation check: the tiny movements</h3></summary>
+
+A **micro animation** is a tiny movement that answers "did that work?" *Tiny. Your button does not need a fireworks show.*
+
+- [ ] Buttons react when pointed at and when pressed
+- [ ] A press shrinks the button only slightly
+- [ ] Switches and checkboxes slide or fill, so the change is visible
+- [ ] Something shows while the app is loading
+- [ ] Success gets a small, clear sign
+- [ ] Errors are shown in words, not only by shaking or turning red
+- [ ] Menus and pop-ups open from where you clicked
+- [ ] Most take about a tenth to three tenths of a second
+- [ ] Things you do all day have little or no movement
+- [ ] It still works when a person asks for less motion
+- [ ] Nothing moves forever without a reason
+
+**A small example to copy:**
+
+```css
+.button {
+  transition: transform 150ms ease-out;
+}
+.button:active {
+  transform: scale(0.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}
+```
+
+**Ask your AI:**
+
+```text
+Look at my buttons, forms and menus. Suggest small movements only where they help someone understand what happened. Say which ones I should remove.
+```
+
+*These are this handbook's own rules of thumb, not an official standard. Adjust to taste.*
+
+</details>
+
+<details>
 <summary><h3>Quick checklist: design check</h3></summary>
 
 - [ ] Colors come from one short list

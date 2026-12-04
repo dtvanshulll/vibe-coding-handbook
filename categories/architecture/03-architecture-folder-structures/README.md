@@ -128,6 +128,21 @@ Other tools, with setup and price notes: [full notes](../../../resources/archite
 </details>
 
 <details>
+<summary><h3>How do I split my project into pieces?</h3></summary>
+
+*"Build the whole thing" is not a task. It's a wish.*
+
+1. **List the features** in everyday words: sign up, add a note, share a note.
+2. **Give each feature its own folder,** so changing one doesn't disturb the others.
+3. **Cut each feature into small tasks** you can finish and check in one sitting.
+4. **Build one feature from screen to saved data** before starting the next.
+5. **Say what each task may and must not change.**
+
+Ready to fill in: [task list](../../../templates/project-docs/tasks.md) and [folder layout](../../../templates/project-docs/design.md).
+
+</details>
+
+<details>
 <summary><h3>What usually goes wrong?</h3></summary>
 
 Picking a pattern because it sounds impressive (microservices for a project with one user) instead of because it fits the team and the problem. Mixing two patterns halfway through without deciding to — half the codebase in layers, half in features, with no rule for which new code goes where. Over-abstracting a small project with interfaces and dependency injection it will never need. Letting the agent invent a new top-level folder every time it's unsure where something goes, instead of asking it to follow the existing structure.
