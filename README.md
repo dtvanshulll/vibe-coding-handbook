@@ -40,23 +40,6 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 Each topic page tells you what's worth using and why, with real setup steps — not a list of unverified links.
 
-## Also here
-
-- [`templates/`](templates/) — PRD template, etc.
-- [`resources/`](resources/) — real tools/links per topic, each checked by hand
-- [`examples/`](examples/) — a filled-out PRD, folder-tree examples
-
-## How entries get evaluated
-
-<details>
-<summary><strong>Isn't this just a list of GitHub links?</strong></summary>
-
-<br>
-
-No — a list of links is what you'd get from a search bar. Every tool or resource in here is checked for whether it actually works, whether it's still maintained, and whether it's genuinely free or has hidden costs behind an API key — not picked because it has the most stars. Full standard: [`CONTRIBUTING.md`](CONTRIBUTING.md).
-
-</details>
-
 ## License
 
 [MIT](LICENSE)
