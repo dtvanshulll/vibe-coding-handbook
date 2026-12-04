@@ -21,7 +21,7 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 ## Categories
 
 <details>
-<summary><strong>Planning & Docs</strong></summary>
+<summary><h3>Planning & Docs</h3></summary>
 
 <br>
 
@@ -32,21 +32,73 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 </details>
 
-**Architecture** — [Architecture & Folder Structures](categories/architecture/03-architecture-folder-structures/README.md)
+<br>
 
-**AI Agents & Automation** — [Agent Configuration](categories/ai-agents-automation/05-agent-configuration/README.md) · [Skills, MCP, Hooks & Subagents](categories/ai-agents-automation/06-skills-mcp-hooks-subagents/README.md)
+---
 
-**UI/UX & Frontend** — [Design Systems](categories/ui-ux-frontend/04-ui-ux-design-systems/README.md) · [Frontend Development](categories/ui-ux-frontend/07-frontend/README.md) · [SEO & Accessibility](categories/ui-ux-frontend/15-seo-accessibility/README.md)
+### Architecture
 
-**Backend & Data** — [Backend Development](categories/backend-data/08-backend/README.md) · [Database & API Design](categories/backend-data/09-database-api/README.md)
+[Architecture & Folder Structures](categories/architecture/03-architecture-folder-structures/README.md)
 
-**Security** — [Security & Authentication](categories/security/10-security-auth/README.md)
+<br>
 
-**Quality & Testing** — [Code Quality & Best Practices](categories/quality-testing/11-code-quality/README.md) · [Testing & Debugging](categories/quality-testing/12-testing-debugging/README.md)
+---
 
-**Shipping & Ops** — [Deployment & DevOps](categories/shipping-ops/13-deployment-devops/README.md) · [Performance & Optimization](categories/shipping-ops/14-performance/README.md) · [Launch & Maintenance](categories/shipping-ops/16-launch-maintenance/README.md)
+### AI Agents & Automation
 
-**Resources** — [Curated GitHub Repos & Resources](categories/curated-resources/17-curated-resources/README.md)
+[Agent Configuration](categories/ai-agents-automation/05-agent-configuration/README.md) · [Skills, MCP, Hooks & Subagents](categories/ai-agents-automation/06-skills-mcp-hooks-subagents/README.md)
+
+<br>
+
+---
+
+### UI/UX & Frontend
+
+[Design Systems](categories/ui-ux-frontend/04-ui-ux-design-systems/README.md) · [Frontend Development](categories/ui-ux-frontend/07-frontend/README.md) · [SEO & Accessibility](categories/ui-ux-frontend/15-seo-accessibility/README.md)
+
+<br>
+
+---
+
+### Backend & Data
+
+[Backend Development](categories/backend-data/08-backend/README.md) · [Database & API Design](categories/backend-data/09-database-api/README.md)
+
+<br>
+
+---
+
+### Security
+
+[Security & Authentication](categories/security/10-security-auth/README.md)
+
+<br>
+
+---
+
+### Quality & Testing
+
+[Code Quality & Best Practices](categories/quality-testing/11-code-quality/README.md) · [Testing & Debugging](categories/quality-testing/12-testing-debugging/README.md)
+
+<br>
+
+---
+
+### Shipping & Ops
+
+[Deployment & DevOps](categories/shipping-ops/13-deployment-devops/README.md) · [Performance & Optimization](categories/shipping-ops/14-performance/README.md) · [Launch & Maintenance](categories/shipping-ops/16-launch-maintenance/README.md)
+
+<br>
+
+---
+
+### Resources
+
+[Curated GitHub Repos & Resources](categories/curated-resources/17-curated-resources/README.md)
+
+<br>
+
+---
 
 Each topic page tells you what's worth using and why, with real setup steps — not a list of unverified links.
 
