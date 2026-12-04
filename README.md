@@ -24,7 +24,11 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *Yes, thinking before building. Wild concept, we know.*<br>
 *Skip it and your agent will happily build the wrong app at record speed.*
 
-[Product Planning](categories/planning-docs/01-product-planning/README.md) · [PRD & Requirements](categories/planning-docs/02-prd-requirements/README.md)
+**[Figure out what you're building →](categories/planning-docs/01-product-planning/README.md)**<br>
+[Lean Canvas](https://leanstack.com) · [Canvanizer](https://canvanizer.com/new/lean-canvas) · [The Mom Test](https://www.momtestbook.com) · [NN/g Competitive Evaluations](https://www.nngroup.com/articles/competitive-usability-evaluations/)
+
+**[Write requirements an agent can't misread →](categories/planning-docs/02-prd-requirements/README.md)**<br>
+[Atlassian PRD Guide](https://www.atlassian.com/agile/product-management/requirements) · [Atlassian PRD Template](https://www.atlassian.com/software/confluence/templates/product-requirements-document) · [Pragmatic Institute: Reqs and Specs](https://www.pragmaticinstitute.com/resources/articles/product/on-reqs-and-specs) · [GitHub Spec Kit](https://github.github.io/spec-kit/)
 
 </details>
 
@@ -34,7 +38,8 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *Putting every file in `src/` is a choice. Not a good one.*<br>
 *Pick a shape now, or your agent will invent five of them.*
 
-[Architecture & Folder Structures](categories/architecture/03-architecture-folder-structures/README.md)
+**[Pick a structure and folder layout →](categories/architecture/03-architecture-folder-structures/README.md)**<br>
+[Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) · [Microsoft Web App Architectures](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures) · [Domain-Driven Design](https://martinfowler.com/bliki/DomainDrivenDesign.html) · [Next.js Project Structure](https://nextjs.org/docs/app/getting-started/project-structure) · [Python Packaging Guide](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
 
 </details>
 
@@ -44,7 +49,11 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *Your agent has no memory of the last 40 times you explained this.*<br>
 *Write it down once, then hand it some actual tools.*
 
-[Agent Configuration](categories/ai-agents-automation/05-agent-configuration/README.md) · [Skills, MCP, Hooks & Subagents](categories/ai-agents-automation/06-skills-mcp-hooks-subagents/README.md)
+**[Teach your agent the house rules →](categories/ai-agents-automation/05-agent-configuration/README.md)**<br>
+[Claude Code Memory](https://code.claude.com/docs/en/memory) · [AGENTS.md](https://agents.md) · [Cursor Project Rules](https://cursor.com/docs/context/rules)
+
+**[Give your agent more tools →](categories/ai-agents-automation/06-skills-mcp-hooks-subagents/README.md)**<br>
+[skills.sh](https://skills.sh) · [anthropics/skills](https://github.com/anthropics/skills) · [Claude Code Hooks](https://code.claude.com/docs/en/hooks) · [Model Context Protocol](https://modelcontextprotocol.io) · [Claude Code Subagents](https://code.claude.com/docs/en/sub-agents)
 
 </details>
 
@@ -54,7 +63,14 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *Left alone, an agent will give you a purple gradient and call it design.*<br>
 *Give it rules, and remind it that screen readers exist.*
 
-[Design Systems](categories/ui-ux-frontend/04-ui-ux-design-systems/README.md) · [Frontend Development](categories/ui-ux-frontend/07-frontend/README.md) · [SEO & Accessibility](categories/ui-ux-frontend/15-seo-accessibility/README.md)
+**[Design systems, colors and components →](categories/ui-ux-frontend/04-ui-ux-design-systems/README.md)**<br>
+[shadcn/ui](https://ui.shadcn.com) · [Radix UI](https://radix-ui.com/primitives) · [Coolors](https://coolors.co) · [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) · [Tailwind CSS](https://tailwindcss.com)
+
+**[Build the frontend →](categories/ui-ux-frontend/07-frontend/README.md)**<br>
+[shadcn/ui](https://ui.shadcn.com) · [Tailwind CSS](https://tailwindcss.com) · [Zustand](https://github.com/pmndrs/zustand) · [Vitest](https://vitest.dev)
+
+**[Get found, stay usable →](categories/ui-ux-frontend/15-seo-accessibility/README.md)**<br>
+[axe DevTools](https://chromewebstore.google.com/detail/lhdoppojpmngadmnindnejefpokejbdd) · [WCAG 2 Checklist](https://webaim.org/standards/wcag/checklist) · [NVDA](https://www.nvaccess.org/download/) · [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 
 </details>
 
@@ -64,7 +80,11 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *Works great with one user, who is you, on your laptop.*<br>
 *Plan the schema and the API before real people show up.*
 
-[Backend Development](categories/backend-data/08-backend/README.md) · [Database & API Design](categories/backend-data/09-database-api/README.md)
+**[Build the server side →](categories/backend-data/08-backend/README.md)**<br>
+[Twelve-Factor App](https://12factor.net/) · [Hono](https://hono.dev) · [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) · [OpenAPI](https://www.openapis.org/)
+
+**[Design your data and APIs →](categories/backend-data/09-database-api/README.md)**<br>
+[PostgreSQL Docs](https://www.postgresql.org/docs/) · [Prisma Migrations](https://www.prisma.io/docs/orm/migrations/how-migrations-work) · [Drizzle ORM](https://orm.drizzle.team) · [JSON:API](https://jsonapi.org/)
 
 </details>
 
@@ -74,7 +94,8 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *"It ran without errors" proves nothing here.*<br>
 *A broken permission check looks exactly like a working one, until it doesn't.*
 
-[Security & Authentication](categories/security/10-security-auth/README.md)
+**[Lock down logins and permissions →](categories/security/10-security-auth/README.md)**<br>
+[OWASP Top 10](https://owasp.org/Top10/2025/) · [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) · [Better Auth](https://www.better-auth.com/)
 
 </details>
 
@@ -84,7 +105,11 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *"Looks right to me" is not a test suite.*<br>
 *Read what the agent wrote, then make it prove it works.*
 
-[Code Quality & Best Practices](categories/quality-testing/11-code-quality/README.md) · [Testing & Debugging](categories/quality-testing/12-testing-debugging/README.md)
+**[Keep the code readable →](categories/quality-testing/11-code-quality/README.md)**<br>
+[Code Smells](https://refactoring.guru/refactoring/smells) · [ESLint](https://eslint.org) · [Google Code Review Guide](https://google.github.io/eng-practices/review/) · [OWASP Code Review Guide](https://owasp.org/projects/code-review-guide)
+
+**[Prove it actually works →](categories/quality-testing/12-testing-debugging/README.md)**<br>
+[Playwright](https://playwright.dev/) · [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) · [pytest](https://docs.pytest.org/)
 
 </details>
 
@@ -94,7 +119,14 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *"Runs on my machine" is not a deployment strategy.*<br>
 *Get it live, keep it fast, and hear about outages before Twitter does.*
 
-[Deployment & DevOps](categories/shipping-ops/13-deployment-devops/README.md) · [Performance & Optimization](categories/shipping-ops/14-performance/README.md) · [Launch & Maintenance](categories/shipping-ops/16-launch-maintenance/README.md)
+**[Ship it to production →](categories/shipping-ops/13-deployment-devops/README.md)**<br>
+[Vercel](https://vercel.com/docs/frameworks/full-stack/nextjs) · [GitHub Actions](https://docs.github.com/en/actions/get-started/quickstart) · [Docker](https://docs.docker.com/guides/get-started/) · [Railway](https://railway.com/)
+
+**[Make it fast →](categories/shipping-ops/14-performance/README.md)**<br>
+[Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) · [Web Vitals](https://web.dev/vitals) · [Chrome Performance Panel](https://developer.chrome.com/docs/devtools/performance) · [py-spy](https://github.com/benfred/py-spy)
+
+**[Keep it alive after launch →](categories/shipping-ops/16-launch-maintenance/README.md)**<br>
+[Sentry](https://sentry.io) · [UptimeRobot](https://uptimerobot.com) · [Keep a Changelog](https://keepachangelog.com)
 
 </details>
 
@@ -104,7 +136,8 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 *More links, because you clearly didn't have enough tabs open.*<br>
 *At least someone checked these ones.*
 
-[Curated GitHub Repos & Resources](categories/curated-resources/17-curated-resources/README.md)
+**[Skill libraries and awesome lists →](categories/curated-resources/17-curated-resources/README.md)**<br>
+[skills.sh](https://skills.sh) · [anthropics/skills](https://github.com/anthropics/skills) · [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) · [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
 
 </details>
 
