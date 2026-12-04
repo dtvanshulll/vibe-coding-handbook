@@ -1,12 +1,14 @@
 # Architecture & Folder Structures
 
-## What is it?
+## Can't the agent just figure out where files go?
 
-How you organize code into folders and layers, and which rules govern what's allowed to depend on what. The architecture is the rules; the folder structure is just where the proof of those rules lives on disk.
+It will *figure something out* — that's not the same as figuring out something good.
+
+Architecture is how you organize code into folders and layers, and which rules govern what's allowed to depend on what. The architecture is the rules; the folder structure is just where the proof of those rules lives on disk.
 
 ## Why do we need it?
 
-An agent generating code has to put new files somewhere. Without a structure, it guesses, and every guess is a little different — a service here, a duplicate helper there. A clear structure gives the agent (and you) a consistent answer to "where does this go," so the codebase stays navigable as it grows instead of turning into one folder with forty files in it.
+An agent generating code has to put new files somewhere. Without a structure, it guesses, and every guess is a little different — a service here, a duplicate helper there. A clear structure gives the agent (and you) a consistent answer to "where does this go," so the codebase stays navigable as it grows instead of turning into one folder with forty files in it and a `utils2.js`.
 
 ## When do we create it?
 
@@ -43,6 +45,14 @@ src/
 
 No pattern here is the default choice. Which one fits depends on team size, how many features ship in parallel, how long the project needs to live, and whether the framework you're using already has an opinion (Rails and Laravel expect MVC; fighting that costs more than it saves).
 
+| If you are... | Pick... | Not... |
+| --- | --- | --- |
+| One person, one weekend | Layered, or one flat `src/` | Microservices — *you are not Netflix* |
+| Several features shipping in parallel | Feature-Based | A single god-folder nobody can review alone |
+| Expecting the database or framework to change later | Clean Architecture | Anything that lets infrastructure leak into business rules |
+
+*"Everyone's using it" isn't a requirement — your team size, lifespan, and framework are.*
+
 ## How can AI help?
 
 Have the agent propose a structure from your requirements, then check its reasoning against your actual constraints — team size, expected lifespan, how many features will be built at once.
@@ -58,6 +68,8 @@ See [`resources/architecture-folder-structures.md`](../../../resources/architect
 ## What mistakes should we avoid?
 
 Picking a pattern because it sounds impressive (microservices for a project with one user) instead of because it fits the team and the problem. Mixing two patterns halfway through without deciding to — half the codebase in layers, half in features, with no rule for which new code goes where. Over-abstracting a small project with interfaces and dependency injection it will never need. Letting the agent invent a new top-level folder every time it's unsure where something goes, instead of asking it to follow the existing structure.
+
+> Your agent will follow the structure you give it *exactly* — including the parts you didn't mean to establish as a pattern.
 
 ## Recommended approach
 

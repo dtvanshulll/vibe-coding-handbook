@@ -4,9 +4,9 @@
 
 Keeping code readable and maintainable as an agent writes more of it — clear naming, no dead code, no copy-pasted logic, nothing built that nobody asked for.
 
-## Why do we need it?
+## Why does my "working" code still need a review?
 
-An agent doesn't get tired or bored, so it will happily add a config option nobody needs, a fallback for an error that can't happen, or a comment that just restates the line below it. None of that shows up as a bug today. It shows up three months later as a codebase nobody wants to touch.
+An agent doesn't get tired or bored, so it will happily add a config option nobody needs, a fallback for an error that can't happen, or a comment that just restates the line below it. *It is the most productive teammate you've ever had, and also the one most likely to build a staircase to nowhere because it looked structurally sound.* None of that shows up as a bug today. It shows up three months later as a codebase nobody wants to touch.
 
 ## When do we create it?
 
@@ -27,6 +27,8 @@ Names that say what something does, not vague abbreviations. No speculative code
 See [`resources/code-quality.md`](../../../resources/code-quality.md) — a code smells catalog, Google's code review guide, and OWASP's code review guide.
 
 ## What mistakes should we avoid?
+
+> "It runs" and "it's good" are different sentences. Only one of them should get you to merge.
 
 Treating the agent's first draft as finished because it runs. Letting "it works" substitute for "a person could maintain this." Approving a large diff without actually reading it, because reviewing agent output feels less necessary than reviewing a person's.
 

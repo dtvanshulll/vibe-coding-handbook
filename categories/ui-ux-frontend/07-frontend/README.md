@@ -1,12 +1,14 @@
 # Frontend Development
 
-## What is it?
+## Isn't this just the easy part?
 
-The part of the app a user actually sees and clicks: components, layout, state, and the styling that ties them together. For an agent, this is usually the fastest thing to build and the easiest thing to build inconsistently.
+*It's the fastest part to build. That's exactly the problem.*
+
+The frontend is the part of the app a user actually sees and clicks: components, layout, state, and the styling that ties them together. An agent can generate a working screen in minutes — and will happily generate ten screens in ten slightly different styles if you let it.
 
 ## Why do we need it?
 
-An agent can generate a working screen in minutes, but without a design system (topic 04) and clear conventions, each screen ends up structured differently from the last. Frontend work is also where small decisions compound fastest — a loose state-management choice on screen one becomes a mess by screen ten.
+Without a design system (topic 04) and clear conventions, that "ten screens, ten styles" problem gets worse the longer you work. Frontend is also where small decisions compound fastest — a loose state-management choice on screen one becomes a mess by screen ten.
 
 ## When do we create it?
 
@@ -30,7 +32,9 @@ See [`resources/frontend.md`](../../../resources/frontend.md) for the current li
 
 ## What mistakes should we avoid?
 
-Letting the agent pick a new state-management approach on every feature because it's faster than checking what you already use. Building the UI before the data shape is settled, then rewriting components when the real API response doesn't match what you guessed. Accepting a component that "looks right" without checking it handles loading, empty, and error states — those are usually missing from a first pass.
+Letting the agent pick a new state-management approach on every feature because it's faster than checking what you already use. Building the UI before the data shape is settled, then rewriting components when the real API response doesn't match what you guessed.
+
+> Accepting a component that "looks right" without checking it handles loading, empty, and error states. It almost never does on the first pass — *it looked right because you weren't looking at the right thing.*
 
 ## Recommended approach
 

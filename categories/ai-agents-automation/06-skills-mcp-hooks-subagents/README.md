@@ -1,8 +1,17 @@
 # Skills, MCP Servers, Hooks & Subagents
 
-## What is it?
+## Four extensions walk into a bar — what do they even do?
 
-Four different ways to extend what an AI coding agent can do, beyond its default behavior. A **skill** is a packaged set of instructions for a specific kind of task. An **MCP server** connects the agent to an external tool or data source (a database, a browser, an API). A **hook** runs a command automatically when something happens (a tool call, a file edit). A **subagent** is a separate agent instance you delegate a task to, often with its own tools and a fresh context.
+Four different ways to extend what an AI coding agent can do, beyond its default behavior:
+
+| Extension | What it actually is |
+|---|---|
+| **Skill** | A packaged set of instructions for a specific kind of task |
+| **MCP server** | A connection to an external tool or data source (a database, a browser, an API) |
+| **Hook** | A command that runs automatically when something happens (a tool call, a file edit) |
+| **Subagent** | A separate agent instance you delegate a task to, with its own tools and a fresh context |
+
+They're easy to confuse because they all sound like "the agent does more stuff now." They're not interchangeable.
 
 ## Why do we need it?
 
@@ -30,7 +39,11 @@ See [`resources/skills-mcp-hooks-subagents.md`](../../../resources/skills-mcp-ho
 
 ## What mistakes should we avoid?
 
-Installing a skill without reading what it actually does — skills run with full agent permissions, so a bad one can do real damage. Treating a security scanner's warning as a verdict without reading the flagged content yourself; some flags are heuristics, not proof of anything malicious — this repo's own build installed two skills that both got flagged, and reading their bundled scripts directly (not just the flag) was what confirmed they were safe to use. Reaching for a subagent for something small enough to just do inline, which adds overhead for no benefit. Writing a skill so generic it doesn't actually save you from explaining anything.
+> **Installing a skill without reading what it actually does.** Skills run with full agent permissions — a bad one can do real damage, not just give bad advice.
+
+Treating a security scanner's warning as a verdict instead of a prompt to go look. Some flags are heuristics, not proof of anything malicious — this repo's own build installed two skills that both got flagged, and reading their bundled scripts directly (not just trusting the red flag) was what confirmed they were safe. *The scanner raised an eyebrow. It didn't call the police.*
+
+Reaching for a subagent for something small enough to just do inline, which adds overhead for no benefit. Writing a skill so generic it doesn't actually save you from explaining anything.
 
 ## Recommended approach
 

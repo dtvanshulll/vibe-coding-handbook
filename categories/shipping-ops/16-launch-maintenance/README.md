@@ -4,9 +4,9 @@
 
 Everything that happens after you ship: watching for things breaking, fixing what breaks, and deciding what to build next based on how people actually use the thing.
 
-## Why do we need it?
+## Isn't shipping the finish line?
 
-An agent-built app doesn't stop needing attention once it's live. Bugs show up under real traffic that never showed up in testing. Users ask for things the PRD never covered. Without a plan for this, "launched" quietly turns into "abandoned."
+*It's the starting gun.* An agent-built app doesn't stop needing attention once it's live. Bugs show up under real traffic that never showed up in testing. Users ask for things the PRD never covered. Without a plan for this, "launched" quietly turns into "abandoned."
 
 ## When do we create it?
 
@@ -30,7 +30,9 @@ See [`resources/launch-maintenance.md`](../../../resources/launch-maintenance.md
 
 ## What mistakes should we avoid?
 
-Launching with no error monitoring and finding out about bugs from angry users instead of a dashboard. Treating the original PRD as unchangeable once real usage contradicts it. Fixing every bug report the moment it arrives instead of batching and prioritizing. Going quiet on a public project instead of saying "still maintained, just slow right now."
+> Launching with no error monitoring means your bug tracker is Twitter.
+
+Finding out about bugs from angry users instead of a dashboard. Treating the original PRD as unchangeable once real usage contradicts it. Fixing every bug report the moment it arrives instead of batching and prioritizing. Going quiet on a public project instead of saying "still maintained, just slow right now."
 
 ## Recommended approach
 

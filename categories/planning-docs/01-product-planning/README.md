@@ -1,12 +1,16 @@
 # Product Planning
 
-## What is it?
+## Do I really need to plan before I start prompting?
 
-The thinking you do before you open an editor or ask an agent to build anything. It means naming the problem, checking who else has solved it, and deciding how much you need to write down before coding starts.
+Yes. *Unless your development strategy is "vibe it into existence and see what happens."*
+
+Product planning is the thinking you do before you open an editor or ask an agent to build anything. It means naming the problem, checking who else has solved it, and deciding how much you need to write down before coding starts.
 
 ## Why do we need it?
 
-An agent will happily build the wrong thing, fast. Planning first catches a bad idea or a redundant one before you've burned a day of agent sessions on it. It also gives the agent something concrete to work from instead of guessing at your intent.
+An agent will happily build the wrong thing, *fast* — confidently, too. Planning first catches a bad idea or a redundant one before you've burned a day of agent sessions on it. It also gives the agent something concrete to work from instead of guessing at your intent.
+
+> **The catch:** an agent can't tell the difference between "a great idea" and "a confidently-worded bad idea." That part's still on you.
 
 ## When do we create it?
 
@@ -30,7 +34,7 @@ See [`resources/product-planning.md`](../../../resources/product-planning.md) fo
 
 ## What mistakes should we avoid?
 
-Skipping straight to tech choices because a stack feels familiar. Researching competitors for a week when a day would do. Writing a full PRD for a weekend project that doesn't need one. Treating your own assumptions about users as facts you already checked.
+Skipping straight to tech choices because a stack feels familiar. Researching competitors for a week when a day would do. Writing a full PRD for a weekend project that doesn't need one. Treating your own assumptions about users as facts you already checked — *they aren't, until someone besides you says so.*
 
 ## Recommended approach
 

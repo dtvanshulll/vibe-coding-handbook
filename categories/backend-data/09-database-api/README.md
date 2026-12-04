@@ -1,12 +1,12 @@
 # Database & API Design
 
-## What is it?
+## What even is this?
 
-How your data is structured (tables, columns, relationships) and how other code reaches it (the API's endpoints and the shape of what they return). Two different decisions that have to agree with each other.
+How your data is structured (tables, columns, relationships) and how other code reaches it (the API's endpoints and the shape of what they return). Two different decisions that have to agree with each other — *like two roommates who both think they're in charge of the thermostat.*
 
-## Why do we need it?
+## Why should I care?
 
-A schema that's awkward to query, or an API that leaks internal database structure straight into its responses, is painful to fix once anything depends on it. Migrations get riskier the more data is already sitting in the tables they touch.
+A schema that's awkward to query, or an API that leaks internal database structure straight into its responses, is painful to fix once anything depends on it. Migrations get riskier the more data is already sitting in the tables they touch. *Nobody enjoys a migration that runs at 2am and a rollback that runs at 3.*
 
 ## When do we create it?
 
@@ -27,6 +27,8 @@ A schema with clear table names, explicit foreign keys, and an index on anything
 See [`resources/database-api.md`](../../../resources/database-api.md) — PostgreSQL's own docs, Prisma's migration guide, and the JSON:API spec for a conventional response shape.
 
 ## What mistakes should we avoid?
+
+> If your API response is just `SELECT *` wearing a trench coat, a client will eventually see a field it was never supposed to.
 
 Letting the API response shape be a direct dump of the database row. Adding a column without thinking through what happens to rows that already exist. Skipping indexes until a query is already slow in production.
 

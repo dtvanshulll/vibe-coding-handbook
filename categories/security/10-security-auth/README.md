@@ -8,6 +8,8 @@ Making sure only the right people (or systems) can see or change the right data.
 
 Agents write code that works for the case you asked about and often nothing else — including the security case you didn't think to ask about. A login flow that works for a legitimate user and an endpoint that leaks another user's data under the wrong input can look identical in a quick test.
 
+> This is the one topic in the handbook where "it ran without errors" tells you nothing. A broken auth check fails silently, by working.
+
 ## When do we create it?
 
 Authentication patterns get decided early, alongside the backend ([topic 08](../../backend-data/08-backend/README.md)). Authorization checks get written into every endpoint as you build it — not bolted on afterward.
@@ -27,6 +29,11 @@ Passwords hashed with bcrypt, Argon2, or scrypt — never stored in plain text o
 See [`resources/security-auth.md`](../../../resources/security-auth.md) — the OWASP Top 10, the OWASP API Security Top 10, and Better Auth for a modern, framework-agnostic auth library.
 
 ## What mistakes should we avoid?
+
+| | Answers | Fails silently when |
+|---|---|---|
+| Authentication | "Who are you?" | Checked once, then assumed forever |
+| Authorization | "Are you allowed to touch *this specific thing*?" | Checked for "logged in" but not "owns this resource" |
 
 Checking that a user is logged in and stopping there — forgetting to check they own the specific thing they're asking for. Rolling your own password hashing or session handling instead of using a maintained library. Putting a secret key in frontend code or in an environment variable prefixed in a way that gets bundled into the client.
 

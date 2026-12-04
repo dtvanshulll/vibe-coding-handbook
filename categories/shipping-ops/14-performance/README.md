@@ -4,9 +4,9 @@
 
 Making the app respond quickly and not waste resources — fast page loads, fast queries, no memory or CPU wasted on things nobody needed done that often.
 
-## Why do we need it?
+## Why does my app feel slow if nothing's "broken"?
 
-Agents default to the first correct-looking solution, not the fastest one: an unindexed query, a component re-rendering on every keystroke, an image shipped at full resolution. None of that breaks the app. All of it makes it feel slow, and slow apps lose users before anyone files a complaint.
+Because *working* and *fast* are different claims. Agents default to the first correct-looking solution, not the fastest one: an unindexed query, a component re-rendering on every keystroke, an image shipped at full resolution. None of that breaks the app. All of it makes it feel slow, and slow apps lose users before anyone files a complaint.
 
 ## When do we create it?
 
@@ -30,7 +30,9 @@ See [`resources/performance.md`](../../../resources/performance.md) for the curr
 
 ## What mistakes should we avoid?
 
-Optimizing before measuring, so you fix something that was never slow. Micro-optimizing a function that runs once a day while a query that runs on every page load stays untouched. Trusting an agent's claim that something is "now faster" without re-measuring it the same way you measured before. Adding caching before you've found the actual bottleneck — caching hides a slow thing, it doesn't fix it.
+> Optimizing before measuring is just guessing with extra steps.
+
+Fixing something that was never slow. Micro-optimizing a function that runs once a day while a query that runs on every page load stays untouched. Trusting an agent's claim that something is "now faster" without re-measuring it the same way you measured before. Adding caching before you've found the actual bottleneck — caching hides a slow thing, it doesn't fix it.
 
 ## Recommended approach
 

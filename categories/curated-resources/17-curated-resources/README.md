@@ -1,8 +1,8 @@
 # Curated GitHub Repositories & Resources
 
-## What is this?
+## Is this just a links dump?
 
-A short list of places to find more tools, skills, and repos for building software with AI coding agents — beyond what's linked in the other 16 topics. Not a complete directory. Just real, currently-maintained things worth knowing about.
+*A links dump wouldn't have a "last checked" date.* This is a short list of places to find more tools, skills, and repos for building software with AI coding agents — beyond what's linked in the other 16 topics. Not a complete directory. Just real, currently-maintained things worth knowing about.
 
 ## How to use it
 
@@ -30,7 +30,9 @@ Start with whichever group matches what you're missing right now. Check each ent
 
 ## What mistakes should we avoid?
 
-Installing a skill because it has a lot of installs without reading what it actually does — install counts aren't quality signals. Treating any of these lists as complete; new skills and tools show up constantly. Skipping security review on a skill just because it came from a popular list.
+> Install count is a popularity signal, not a safety signal. Read the skill before you run it.
+
+Treating any of these lists as complete; new skills and tools show up constantly. Skipping security review on a skill just because it came from a popular list.
 
 ## What's next?
 

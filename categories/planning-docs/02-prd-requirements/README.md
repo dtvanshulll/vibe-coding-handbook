@@ -1,12 +1,14 @@
 # PRD & Requirements
 
-## What is it?
+## Do I really need a PRD?
 
-A short written answer to three questions: what problem you're solving, who has it, and what "done" looks like. A PRD (product requirements document) turns the idea from topic 01 into something specific enough that someone — you, an agent, a teammate — can build from it without guessing.
+Yes. Unless your development strategy is *"I'll figure it out while breaking things."*
+
+A PRD (product requirements document) is a short written answer to three questions: what problem you're solving, who has it, and what "done" looks like. It turns the idea from topic 01 into something specific enough that someone — you, an agent, a teammate — can build from it without guessing.
 
 ## Why do we need it?
 
-An agent follows whatever is in front of it. If that's a vague prompt, it'll fill the gaps with its own assumptions, and they won't match yours. A PRD forces the gaps closed before any code gets written, so you're debugging requirements on paper instead of debugging a wrong feature after it's built.
+An agent follows whatever is in front of it. If that's a vague prompt, it'll fill the gaps with its own assumptions, and they won't match yours. A PRD forces the gaps closed before any code gets written, so you're debugging requirements on paper instead of debugging a wrong feature *after* it's built — on paper, a bad requirement just gets crossed out; in code, it gets a Jira ticket.
 
 ## When do we create it?
 
@@ -30,7 +32,7 @@ See [`resources/prd-requirements.md`](../../../resources/prd-requirements.md) fo
 
 ## What mistakes should we avoid?
 
-Writing requirements as solutions ("add a settings toggle for X") instead of needs ("users need to turn off X"). Padding the doc with sections nobody will reread, until it's long enough that nobody rereads it. Skipping the success metric because it's hard to pin down a number — that's exactly when you need one most. Writing a PRD once and never touching it again when the idea shifts underneath it.
+Writing requirements as solutions ("add a settings toggle for X") instead of needs ("users need to turn off X"). Padding the doc with sections nobody will reread, until it's long enough that nobody rereads it — *congratulations, you've reinvented the enterprise spec nobody opens.* Skipping the success metric because it's hard to pin down a number — that's exactly when you need one most. Writing a PRD once and never touching it again when the idea shifts underneath it.
 
 ## Recommended approach
 

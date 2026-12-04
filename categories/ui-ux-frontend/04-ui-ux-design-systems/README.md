@@ -1,12 +1,14 @@
 # UI/UX Design & Design Systems
 
-## What is it?
+## Why does my agent-built app look like five apps stitched together?
 
-The rules that keep an app looking and feeling like one product: a fixed set of colors, type sizes, spacing values, and reusable components, written down somewhere an agent can read them.
+Because you never told it which app to look like.
+
+A design system is the rules that keep an app looking and feeling like one product: a fixed set of colors, type sizes, spacing values, and reusable components, written down somewhere an agent can read them.
 
 ## Why do we need it?
 
-Without one, every screen an agent builds picks its own shade of blue and its own button style. You end up with ten versions of the same component and no name for any of them. A written design system gives the agent a single source to match instead of guessing from the last file it saw.
+Without one, every screen an agent builds picks its own shade of blue and its own button style. You end up with ten versions of the same component and no name for any of them — *a design system of one, several times over.* A written design system gives the agent a single source to match instead of guessing from the last file it saw.
 
 ## When do we create it?
 
@@ -31,6 +33,8 @@ See [`resources/ui-ux-design-systems.md`](../../../resources/ui-ux-design-system
 ## What mistakes should we avoid?
 
 Writing a 50-section design system before you've built anything, then ignoring it once real screens force compromises. Letting every new component invent its own spacing value because writing it down felt like overhead. Treating the design system as decoration instead of as the thing that keeps an agent from re-inventing a button every time you ask for one.
+
+> A design system nobody follows is just a Figma file with extra steps.
 
 ## Recommended approach
 

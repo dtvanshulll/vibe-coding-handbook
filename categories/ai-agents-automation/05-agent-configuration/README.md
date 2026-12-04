@@ -1,12 +1,14 @@
 # AI Coding Agent Configuration
 
-## What is it?
+## Do I really need a config file?
 
-A file in your repo that tells your AI coding agent how this specific project works: conventions, commands, things to never do. Claude Code reads `CLAUDE.md`; Codex, Cursor, and several other agents read the shared `AGENTS.md` format.
+*You could keep retyping "use pnpm, not npm" at the start of every session forever.* Some people do. They also reheat coffee in the microwave four times before finishing it.
+
+A config file is just a file in your repo that tells your AI coding agent how **this specific project** works: conventions, commands, things to never touch. Claude Code reads `CLAUDE.md`; Codex, Cursor, and several other agents read the shared `AGENTS.md` format.
 
 ## Why do we need it?
 
-Without it, you repeat the same instructions ("use pnpm, not npm," "never touch the migrations folder by hand") in every single session. The agent also has no way to know your project's quirks unless you tell it fresh each time. A config file loads automatically, so the agent starts each session already knowing the rules.
+Without one, you repeat the same corrections every single session, and the agent has no way to know your project's quirks unless you re-explain them fresh each time. A config file loads automatically, so the agent starts already knowing the rules — instead of learning them the hard way, again, on your production branch.
 
 ## When do we create it?
 
@@ -30,7 +32,11 @@ See [`resources/agent-configuration.md`](../../../resources/agent-configuration.
 
 ## What mistakes should we avoid?
 
-Writing a long file full of generic advice ("write clean code") that doesn't tell the agent anything it didn't already know. Letting the file go stale after a refactor, so it actively misleads the agent. Putting secrets or credentials in it — it's usually committed to the repo. Writing it once at the start and never touching it again, instead of updating it the moment the agent gets something wrong that the file could have prevented.
+Writing a long file full of generic advice ("write clean code") that tells the agent nothing it didn't already know — it's wallpaper, not instruction. Letting the file go stale after a refactor, so it actively misleads the agent instead of helping it.
+
+> **Never put secrets or credentials in this file.** It's usually committed to the repo, which means it's usually committed to the internet too.
+
+Writing it once at the start and never touching it again, instead of updating it the moment the agent gets something wrong that the file could have prevented.
 
 ## Recommended approach
 

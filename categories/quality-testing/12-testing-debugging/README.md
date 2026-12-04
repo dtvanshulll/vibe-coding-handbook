@@ -6,7 +6,7 @@ Checking that what the agent built actually does what you asked, and finding out
 
 ## Why do we need it?
 
-An agent produces code that looks right, runs without errors, and still does the wrong thing — swapped arguments, an off-by-one, a condition that's backwards. "It compiled" and "it works" are different claims, and only testing tells you which one you have.
+An agent produces code that looks right, runs without errors, and still does the wrong thing — swapped arguments, an off-by-one, a condition that's backwards. "It compiled" and "it works" are different claims, and only testing tells you which one you have. *The agent will tell you it works either way, with equal confidence.*
 
 ## When do we create it?
 
@@ -30,7 +30,9 @@ See [`resources/testing-debugging.md`](../../../resources/testing-debugging.md) 
 
 ## What mistakes should we avoid?
 
-Writing tests that mock everything and therefore test nothing. Chasing 100% coverage on code nobody's worried about while the risky part has none. Asking the agent to "fix it" before you understand what's actually broken — you'll get a patch that hides the symptom instead of the cause. Deleting a failing test instead of fixing it.
+> A test suite that mocks every real dependency is a very elaborate way of testing that mocks work.
+
+Writing tests that mock everything and therefore test nothing. Chasing 100% coverage on code nobody's worried about while the risky part has none. Asking the agent to "fix it" before you understand what's actually broken — you'll get a patch that hides the symptom instead of the cause. Deleting a failing test instead of fixing it. *That last one is not debugging. That's lying to your CI pipeline.*
 
 ## Recommended approach
 

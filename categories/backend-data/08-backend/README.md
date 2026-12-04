@@ -1,12 +1,14 @@
 # Backend Development
 
-## What is it?
+## Nobody sees it, so does quality even matter?
 
-The server-side code: request handling, business logic, talking to the database, calling other services, and sending a response back. The part users never see but depend on for everything the frontend shows them.
+*Nobody sees your plumbing either, until it floods the kitchen.*
+
+The backend is the server-side code: request handling, business logic, talking to the database, calling other services, sending a response back. The part users never see but depend on for everything the frontend shows them.
 
 ## Why do we need it?
 
-An agent can write a working endpoint in minutes, but "working" and "correct" aren't the same thing. Without a clear sense of how data flows and who owns which logic, you end up with business rules scattered across routes, no single place to fix a bug, and a backend that's fast to build but slow to change.
+An agent can write a working endpoint in minutes, but **working** and **correct** aren't the same thing. Without a clear sense of how data flows and who owns which logic, you end up with business rules scattered across routes, no single place to fix a bug, and a backend that's fast to build and slow to ever touch again.
 
 ## When do we create it?
 
@@ -28,7 +30,11 @@ See [`resources/backend.md`](../../../resources/backend.md) — the twelve-facto
 
 ## What mistakes should we avoid?
 
-Putting business logic directly in route handlers because it's faster to write that way. Trusting the agent's first draft of input validation — it tends to handle the happy path and skip the rest. Hardcoding config values that will need to change between environments.
+Putting business logic directly in route handlers because it's faster to write that way — it is, right up until the second route needs the same logic and you copy-paste it instead of extracting it.
+
+> **Don't trust the agent's first draft of input validation.** It tends to handle the happy path beautifully and skip everything else — the path where the user is actually trying to break your API.
+
+Hardcoding config values that will need to change between environments — they always do.
 
 ## Recommended approach
 

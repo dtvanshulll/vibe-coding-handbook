@@ -4,9 +4,14 @@
 
 Getting the thing you built onto a server where other people can actually use it, and setting up the checks that run automatically every time you change it.
 
-## Why do we need it?
+## Can't I just copy the files over by hand?
 
-Code on your machine helps nobody. And a deploy done by hand — copy files, restart a process, hope nothing broke — fails quietly and differently every time. A small, repeatable pipeline catches mistakes before they reach users instead of after.
+You can. *You can also perform surgery with a butter knife.* Both work, right up until they don't — a manual deploy fails quietly and differently every time.
+
+| | By hand | Automated |
+|---|---|---|
+| Consistency | Different every time | Same steps every time |
+| Catches a failing test first | No | Yes |
 
 ## When do we create it?
 
@@ -30,7 +35,9 @@ See [`resources/deployment-devops.md`](../../../resources/deployment-devops.md) 
 
 ## What mistakes should we avoid?
 
-Committing a `.env` file with real secrets in it. Deploying by hand every time instead of automating it once the manual steps repeat a third time. Adding a complex CI/CD pipeline to a project with one user and no collaborators — that's effort better spent elsewhere. Skipping a staging/preview step and testing changes directly on what users see.
+> **Committing a `.env` file with real secrets in it** will happen to someone reading this. Don't let it be you.
+
+Deploying by hand every time instead of automating it once the manual steps repeat a third time. Adding a complex CI/CD pipeline to a project with one user and no collaborators — that's effort better spent elsewhere. Skipping a staging/preview step and testing changes directly on what users see.
 
 ## Recommended approach
 

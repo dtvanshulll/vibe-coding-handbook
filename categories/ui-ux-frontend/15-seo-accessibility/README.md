@@ -4,7 +4,9 @@
 
 SEO is making a site understandable to search engines, so the right people can find it. Accessibility is making it usable by people with disabilities — low vision, no vision, limited motor control, cognitive differences. Different audiences, but the same underlying thing: can something other than a sighted mouse-user with no constraints actually use this page.
 
-## Why do we need it?
+## Does anyone actually check this stuff?
+
+*Google does. So does anyone who can't use a mouse.* Skip it and you lose both.
 
 Agents build for the happy path they can see on screen: a mouse-driven, sighted, JS-enabled browser. Skip this and you get pages search engines can't parse (no real headings, no alt text, content that only renders after a click) and that a screen reader or keyboard-only user genuinely cannot operate — not "slightly harder," actually cannot.
 
@@ -30,7 +32,9 @@ See [`resources/seo-accessibility.md`](../../../resources/seo-accessibility.md) 
 
 ## What mistakes should we avoid?
 
-Treating an automated accessibility scanner's "0 issues" as proof the site is accessible — automated tools catch maybe a third of real issues; a keyboard-only pass catches the rest. Hiding content behind JavaScript that only runs on click, so neither search engines nor screen readers ever see it. Keyword-stuffing titles and descriptions instead of writing ones a human would actually click. Using a `<div>` with a click handler instead of a real `<button>`.
+> A scanner reporting "0 issues" means the scanner found nothing — not that there's nothing to find. Automated tools catch maybe a third of real issues; a keyboard-only pass catches the rest.
+
+Hiding content behind JavaScript that only runs on click, so neither search engines nor screen readers ever see it. Keyword-stuffing titles and descriptions instead of writing ones a human would actually click. Using a `<div>` with a click handler instead of a real `<button>`.
 
 ## Recommended approach
 
