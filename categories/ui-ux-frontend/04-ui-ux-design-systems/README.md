@@ -112,6 +112,48 @@ See [Example Design Tokens](../../../examples/example-design-tokens.md) for a re
 </details>
 
 <details>
+<summary><h3>Where can I find inspiration?</h3></summary>
+
+*"Make it look modern" is not a design brief. Go look at something first.*
+
+**Websites to browse**
+
+- [Awwwards](https://www.awwwards.com): award-winning websites, often very flashy.
+- [Mobbin](https://mobbin.com): screens from real phone and web apps.
+- [Refero](https://refero.design): another library of real product screens.
+- [One Page Love](https://onepagelove.com): single-page websites.
+- [Recent](https://recent.design): a design inspiration gallery (the old godly.website address leads here).
+- [21st.dev](https://21st.dev): ready-made page pieces and templates.
+- [Motion examples](https://motion.dev/examples): animation examples.
+
+**Icons**
+
+- [Iconify](https://icon-sets.iconify.design): search many icon sets in one place.
+- [lucide-icons/lucide](https://github.com/lucide-icons/lucide) (check license): clean line icons.
+- [tabler/tabler-icons](https://github.com/tabler/tabler-icons) (MIT): a very large set.
+- [tailwindlabs/heroicons](https://github.com/tailwindlabs/heroicons) (MIT): from the makers of Tailwind CSS.
+- [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) (MIT): icons in several thicknesses.
+- [simple-icons/simple-icons](https://github.com/simple-icons/simple-icons) (CC0-1.0): logos of well-known brands. Brand usage rules still apply.
+
+**Fonts and text**
+
+- [Google Fonts](https://fonts.google.com): a large library of free fonts.
+- [Fontshare](https://www.fontshare.com): another source of free fonts.
+- [Fontpair](https://www.fontpair.co): suggests fonts that go together.
+- [Typescale](https://typescale.com): works out text sizes that match.
+- [fontsource/fontsource](https://github.com/fontsource/fontsource) (MIT): put open-source fonts directly in your project.
+
+**Tip:** screenshot what you like and tell your AI *what* you like about it: the spacing, the colors, the text.
+
+Want your AI to help with this? See the [design skills list](../../ai-agents-automation/06-skills-mcp-hooks-subagents/README.md).
+
+> Get ideas, don't copy someone's whole site. Check the license of anything you download, and some sites charge for full access.
+
+*Links checked to load on 2026-12-04; prices weren't checked.*
+
+</details>
+
+<details>
 <summary><h3>What do the big companies say?</h3></summary>
 
 *The companies with large design teams published their homework. Go ahead and peek.*

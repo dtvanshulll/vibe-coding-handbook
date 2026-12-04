@@ -77,6 +77,37 @@ Other tools, with setup and price notes: [full notes](../../../resources/skills-
 </details>
 
 <details>
+<summary><h3>Which skills help with icons, text, color and design?</h3></summary>
+
+A **skill** is an instruction pack your AI loads for one kind of job. *Think of it as sending your AI to a very short design school.*
+
+| I need help with... | Skill | Good to know |
+|---|---|---|
+| Finding icons | [better-icons](https://github.com/better-auth/better-icons) (MIT) | Searches many icon sets |
+| Text, color, layout, motion | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (MIT) | Separate skills such as better-typography and better-colors |
+| General screen design | [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) (check license) | From Anthropic |
+| Reviewing and polishing a design | [impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0) | Its setup mentions a login, so check what that involves |
+| Company and product websites | [taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT) | Needs Node 22+ and a Chrome-type browser |
+| Pages that don't look AI-made | [hallmark](https://github.com/Nutlope/hallmark) (MIT) | Made by Together AI |
+| Choosing styles, colors and fonts | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT) | A searchable design helper |
+| Animation | [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) | Builds and reviews movement |
+| Browsing more design skills | [ui-skills](https://github.com/ibelick/ui-skills) (MIT) | A collection you can search |
+
+**To install one**, for example:
+
+```bash
+npx skills add jakubkrehel/skills
+```
+
+Other skills may have their own steps, so follow each repo's instructions.
+
+> Pick one or two. Installing all of them gives your AI nine opinions and no decision.
+
+*GitHub repos, licenses and links checked on 2026-12-04. Nothing here was installed or tested for this handbook.*
+
+</details>
+
+<details>
 <summary><h3>Where can I find MCP servers?</h3></summary>
 
 An **MCP server** is a plug that lets your AI use something outside the chat, like a browser or your GitHub account. *Finally, it can break things in more places.*

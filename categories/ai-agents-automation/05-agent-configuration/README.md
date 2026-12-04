@@ -72,6 +72,55 @@ See [Example Agent Configuration](../../../examples/example-agent-config.md) for
 </details>
 
 <details>
+<summary><h3>Can I borrow a good CLAUDE.md from other developers?</h3></summary>
+
+*Yes. Copying homework is finally encouraged.*
+
+- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (no license listed): one short file with four rules: think first, keep it simple, change only what's needed, and check the result. Based on Andrej Karpathy's observations, put together by other people. Start here.
+- [abhishekray07/claude-md-templates](https://github.com/abhishekray07/claude-md-templates) (MIT): starter files for your own rules, your project's rules and private rules.
+- [centminmod/my-claude-code-setup](https://github.com/centminmod/my-claude-code-setup) (MIT): a fuller starter setup with memory files and extras. Read it before copying, because it is a lot.
+- [josix/awesome-claude-md](https://github.com/josix/awesome-claude-md) (no license listed): examples collected from real open-source projects.
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) (MIT): a large collection of tips and ways of working.
+- [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md): an article on why shorter files work better.
+
+> Read a borrowed file before using it. You are letting a stranger give your AI orders.
+
+*GitHub repos, licenses and links checked on 2026-12-04. Nothing here was installed or tested for this handbook.*
+
+</details>
+
+<details>
+<summary><h3>How do I make my AI work faster and better?</h3></summary>
+
+*Shouting "just fix it" a fourth time has a surprisingly low success rate.*
+
+- **Say what "done" looks like.** "The login test passes" beats "make login work."
+- **Give it a way to check itself:** a test, a command to run, or a screenshot.
+- **Ask for a plan first** on anything big. Fixing a plan is cheaper than fixing code.
+- **One task at a time.** Start a fresh chat when you switch topics (`/clear` in Claude Code).
+- **Point at the file.** Don't make it search the whole project for something you can name.
+- **Keep your rules file short.** The longer it is, the easier it is to ignore.
+- **Fix the rule, not just the mistake.** If it happens twice, write it down.
+- **Save work often,** so a bad change is easy to undo.
+
+**A small starter you can paste into `CLAUDE.md`:**
+
+```text
+# How to work in this project
+- Ask before guessing. If something is unclear, stop and ask.
+- Do only what I asked. Do not rewrite other things.
+- Prefer the simplest solution.
+- Explain your plan before big changes.
+- Run the tests before saying it is done, and show me the result.
+- Never put passwords or secret keys in the code.
+- Use plain words when you explain.
+```
+
+**Official guides:** [best practices](https://code.claude.com/docs/en/best-practices) · [memory files](https://code.claude.com/docs/en/memory) · [managing costs](https://code.claude.com/docs/en/costs)
+
+</details>
+
+<details>
 <summary><h3>What do the big companies say?</h3></summary>
 
 *The people who make these AI tools wrote down how to talk to them. Wild that we have to read it.*
