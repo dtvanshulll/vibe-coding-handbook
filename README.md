@@ -36,65 +36,129 @@ It answers two questions: **what's actually worth using**, and **how do you use 
 
 ---
 
-### Architecture
+<details>
+<summary><h3>Architecture</h3></summary>
+
+<br>
+
+*Putting every file in `src/` is a choice. Not a good one.*<br>
+*Pick a shape now, or your agent will invent five of them.*
 
 [Architecture & Folder Structures](categories/architecture/03-architecture-folder-structures/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### AI Agents & Automation
+<details>
+<summary><h3>AI Agents & Automation</h3></summary>
+
+<br>
+
+*Your agent has no memory of the last 40 times you explained this.*<br>
+*Write it down once, then hand it some actual tools.*
 
 [Agent Configuration](categories/ai-agents-automation/05-agent-configuration/README.md) · [Skills, MCP, Hooks & Subagents](categories/ai-agents-automation/06-skills-mcp-hooks-subagents/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### UI/UX & Frontend
+<details>
+<summary><h3>UI/UX & Frontend</h3></summary>
+
+<br>
+
+*Left alone, an agent will give you a purple gradient and call it design.*<br>
+*Give it rules, and remind it that screen readers exist.*
 
 [Design Systems](categories/ui-ux-frontend/04-ui-ux-design-systems/README.md) · [Frontend Development](categories/ui-ux-frontend/07-frontend/README.md) · [SEO & Accessibility](categories/ui-ux-frontend/15-seo-accessibility/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### Backend & Data
+<details>
+<summary><h3>Backend & Data</h3></summary>
+
+<br>
+
+*Works great with one user, who is you, on your laptop.*<br>
+*Plan the schema and the API before real people show up.*
 
 [Backend Development](categories/backend-data/08-backend/README.md) · [Database & API Design](categories/backend-data/09-database-api/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### Security
+<details>
+<summary><h3>Security</h3></summary>
+
+<br>
+
+*"It ran without errors" proves nothing here.*<br>
+*A broken permission check looks exactly like a working one, until it doesn't.*
 
 [Security & Authentication](categories/security/10-security-auth/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### Quality & Testing
+<details>
+<summary><h3>Quality & Testing</h3></summary>
+
+<br>
+
+*"Looks right to me" is not a test suite.*<br>
+*Read what the agent wrote, then make it prove it works.*
 
 [Code Quality & Best Practices](categories/quality-testing/11-code-quality/README.md) · [Testing & Debugging](categories/quality-testing/12-testing-debugging/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### Shipping & Ops
+<details>
+<summary><h3>Shipping & Ops</h3></summary>
+
+<br>
+
+*"Runs on my machine" is not a deployment strategy.*<br>
+*Get it live, keep it fast, and hear about outages before Twitter does.*
 
 [Deployment & DevOps](categories/shipping-ops/13-deployment-devops/README.md) · [Performance & Optimization](categories/shipping-ops/14-performance/README.md) · [Launch & Maintenance](categories/shipping-ops/16-launch-maintenance/README.md)
 
+</details>
+
 <br>
 
 ---
 
-### Resources
+<details>
+<summary><h3>Resources</h3></summary>
+
+<br>
+
+*More links, because you clearly didn't have enough tabs open.*<br>
+*At least someone checked these ones.*
 
 [Curated GitHub Repos & Resources](categories/curated-resources/17-curated-resources/README.md)
+
+</details>
 
 <br>
 
