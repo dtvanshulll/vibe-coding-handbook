@@ -1,14 +1,8 @@
 # Vibe Coding Handbook
 
-A plain-Markdown handbook for planning and building real software with AI coding agents like Claude Code, Codex, and Cursor.
+How to actually plan and build software with an AI coding agent — not just prompts.
 
-## The problem it solves
-
-Most "vibe coding" guides are prompt collections: "write a PRD," "build my website." They skip the thinking that decides whether the result holds together — what to plan before you touch code, how to structure a project, when a document is actually needed and what a good one looks like. Agents are fast at producing output; they don't know what you actually meant unless you've worked that out first. This handbook is the part most guides skip.
-
-## What it does
-
-For each stage of building software with an agent, a topic in this repo explains: what the thing is, why you need it, when to create it, what it should contain, how to prompt an agent for it, which real tools/skills/resources help, what mistakes to avoid, and what to do next. Three topics are fully written now (Product Planning, PRD & Requirements, Architecture & Folder Structures); the rest are stubbed and filled in over time.
+Most guides are "write a PRD" or "build my website." They skip the thinking that decides whether it holds together. This fills that gap.
 
 ## Topics
 
@@ -46,12 +40,12 @@ For each stage of building software with an agent, a topic in this repo explains
 
 #### <u>[17 — Curated GitHub Repositories & Resources](topics/17-curated-resources/README.md)</u>
 
-## How to use this repo
+## Also here
 
-Clone it and read the topics in order, or just browse them on GitHub.
+- [`templates/`](templates/) — PRD template, etc.
+- [`resources/`](resources/) — real tools/links per topic
+- [`examples/`](examples/) — a filled-out PRD, folder-tree examples
 
-## Also in this repo
+## License
 
-- [`templates/`](templates/) — reusable templates (PRD, etc.)
-- [`resources/`](resources/) — supporting reference material per topic
-- [`examples/`](examples/) — worked examples (folder trees, a sample PRD)
+[MIT](LICENSE)
